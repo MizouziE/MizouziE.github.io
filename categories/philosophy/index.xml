@@ -12,9 +12,16 @@
 			<copyright>made by MizouziE</copyright>
 		
 		
-			<lastBuildDate>Sun, 22 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.mizouzie.dev/categories/philosophy/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Death of Ivan Ilyich</title>
+				<link>https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/</link>
+				<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/</guid>
+				<description>A judge on his deathbed realises the proper, pleasant life he built may have been the wrong one</description>
+			</item>
 			<item>
 				<title>The Trial</title>
 				<link>https://www.mizouzie.dev/tldr/the-trial/</link>

@@ -12,12 +12,12 @@ related:
     url: https://www.mizouzie.dev/tldr/sapiens/index.md
   - title: "Prisoners of Geography"
     url: https://www.mizouzie.dev/tldr/prisoners-of-geography/index.md
+  - title: "The Death of Ivan Ilyich"
+    url: https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/index.md
   - title: "The Trial"
     url: https://www.mizouzie.dev/tldr/the-trial/index.md
   - title: "The Prince"
     url: https://www.mizouzie.dev/tldr/the-prince/index.md
-  - title: "The Dark Forest"
-    url: https://www.mizouzie.dev/tldr/the-dark-forest/index.md
 ---
 
 # Guns, Germs and Steel

@@ -10,14 +10,14 @@ tags: ["productivity","work"]
 related:
   - title: "Atomic Habits"
     url: https://www.mizouzie.dev/tldr/atomic-habits/index.md
+  - title: "The Death of Ivan Ilyich"
+    url: https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/index.md
   - title: "The Checklist Manifesto"
     url: https://www.mizouzie.dev/tldr/the-checklist-manifesto/index.md
   - title: "3 things the best senior developers do"
     url: https://www.mizouzie.dev/articles/best-senior-developer/index.md
   - title: "Developing a Laravel Application using Tinker"
     url: https://www.mizouzie.dev/articles/developing-a-laravel-app-using-tinker/index.md
-  - title: "Emotional Intelligence"
-    url: https://www.mizouzie.dev/tldr/emotional-intelligence/index.md
 ---
 
 # REWORK

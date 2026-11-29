@@ -14,10 +14,10 @@ related:
     url: https://www.mizouzie.dev/tldr/atomic-habits/index.md
   - title: "The Checklist Manifesto"
     url: https://www.mizouzie.dev/tldr/the-checklist-manifesto/index.md
+  - title: "The Death of Ivan Ilyich"
+    url: https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/index.md
   - title: "Why I Am So Clever"
     url: https://www.mizouzie.dev/tldr/why-i-am-so-clever/index.md
-  - title: "The Road"
-    url: https://www.mizouzie.dev/tldr/the-road/index.md
 ---
 
 # Emotional Intelligence
