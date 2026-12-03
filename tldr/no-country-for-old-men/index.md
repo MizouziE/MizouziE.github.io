@@ -12,6 +12,8 @@ related:
     url: https://www.mizouzie.dev/tldr/the-road/index.md
   - title: "Lila"
     url: https://www.mizouzie.dev/tldr/lila/index.md
+  - title: "The Sun Also Rises"
+    url: https://www.mizouzie.dev/tldr/the-sun-also-rises/index.md
 ---
 
 # No Country for Old Men

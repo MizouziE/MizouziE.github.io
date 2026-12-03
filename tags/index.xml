@@ -12,9 +12,16 @@
 			<copyright>made by MizouziE</copyright>
 		
 		
-			<lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.mizouzie.dev/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Dnf</title>
+				<link>https://www.mizouzie.dev/tags/dnf/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/dnf/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Culture</title>
 				<link>https://www.mizouzie.dev/tags/culture/</link>

@@ -12,9 +12,16 @@
 			<copyright>made by MizouziE</copyright>
 		
 		
-			<lastBuildDate>Sat, 10 Apr 2010 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.mizouzie.dev/categories/fiction/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Sun Also Rises</title>
+				<link>https://www.mizouzie.dev/tldr/the-sun-also-rises/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tldr/the-sun-also-rises/</guid>
+				<description>DNF at chapter 9. Post-war expats drift between Paris cafés, drinking and bickering about nothing in particular</description>
+			</item>
 			<item>
 				<title>The Road</title>
 				<link>https://www.mizouzie.dev/tldr/the-road/</link>

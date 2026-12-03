@@ -12,9 +12,16 @@
 			<copyright>made by MizouziE</copyright>
 		
 		
-			<lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.mizouzie.dev/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Sun Also Rises</title>
+				<link>https://www.mizouzie.dev/tldr/the-sun-also-rises/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tldr/the-sun-also-rises/</guid>
+				<description>DNF at chapter 9. Post-war expats drift between Paris cafés, drinking and bickering about nothing in particular</description>
+			</item>
 			<item>
 				<title>The Death of Ivan Ilyich</title>
 				<link>https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/</link>

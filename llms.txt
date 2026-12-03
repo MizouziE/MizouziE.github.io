@@ -48,6 +48,7 @@
 
 ## tl;dr
 
+- [The Sun Also Rises](https://www.mizouzie.dev/tldr/the-sun-also-rises/index.md): DNF at chapter 9. Post-war expats drift between Paris cafés, drinking and bickering about nothing in particular
 - [The Death of Ivan Ilyich](https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/index.md): A judge on his deathbed realises the proper, pleasant life he built may have been the wrong one
 - [The Trial](https://www.mizouzie.dev/tldr/the-trial/index.md): A man is arrested and thrust into a pantomime of western legalism, all the while never being told what for
 - [The Prince](https://www.mizouzie.dev/tldr/the-prince/index.md): A user's guide to power, with morality filed under tools

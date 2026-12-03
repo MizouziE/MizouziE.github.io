@@ -12,9 +12,16 @@
 			<copyright>made by MizouziE</copyright>
 		
 		
-			<lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.mizouzie.dev/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Fiction</title>
+				<link>https://www.mizouzie.dev/categories/fiction/</link>
+				<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/categories/fiction/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Philosophy</title>
 				<link>https://www.mizouzie.dev/categories/philosophy/</link>
@@ -83,13 +90,6 @@
 				<link>https://www.mizouzie.dev/categories/history/</link>
 				<pubDate>Tue, 16 Aug 2016 00:00:00 +0000</pubDate>
 				<guid>https://www.mizouzie.dev/categories/history/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Fiction</title>
-				<link>https://www.mizouzie.dev/categories/fiction/</link>
-				<pubDate>Sat, 10 Apr 2010 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/categories/fiction/</guid>
 				<description></description>
 			</item>
 	</channel>
