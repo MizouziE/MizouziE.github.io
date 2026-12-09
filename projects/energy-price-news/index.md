@@ -13,8 +13,8 @@ related:
     url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
   - title: "Blade Trick Randomiser"
     url: https://www.mizouzie.dev/projects/blade-trick-randomiser/index.md
-  - title: "Code Block Click Copy"
-    url: https://www.mizouzie.dev/articles/code-block-click-copy/index.md
+  - title: "Automate Hugo Site Publication to GitHub Pages"
+    url: https://www.mizouzie.dev/articles/automate-hugo-site-publication-to-github-pages/index.md
 ---
 
 # Energy Price News API

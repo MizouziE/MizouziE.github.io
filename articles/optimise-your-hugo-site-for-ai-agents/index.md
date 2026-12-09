@@ -11,10 +11,10 @@ related:
     url: https://www.mizouzie.dev/articles/whats-the-point-of-all-the-static-analysis/index.md
   - title: "A Reply from the Machine"
     url: https://www.mizouzie.dev/articles/a-reply-from-the-machine/index.md
+  - title: "Automate Hugo Site Publication to GitHub Pages"
+    url: https://www.mizouzie.dev/articles/automate-hugo-site-publication-to-github-pages/index.md
   - title: "New Side Project - AI as a Creator"
     url: https://www.mizouzie.dev/articles/new-side-project-ai-as-a-creator/index.md
-  - title: "Why I won't use AI on this blog"
-    url: https://www.mizouzie.dev/articles/why-i-wont-use-ai/index.md
 ---
 
 # Optimise Your Hugo Site for AI Agents

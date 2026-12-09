@@ -176,6 +176,15 @@
     <loc>https://www.mizouzie.dev/categories/self-help/</loc>
     <lastmod>2025-12-25T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://www.mizouzie.dev/articles/automate-hugo-site-publication-to-github-pages/</loc>
+    <lastmod>2025-12-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/tags/automation/</loc>
+    <lastmod>2025-12-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/tags/github/</loc>
+    <lastmod>2025-12-10T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://www.mizouzie.dev/articles/code-block-click-copy/</loc>
     <lastmod>2025-12-09T00:00:00+00:00</lastmod>
   </url><url>
@@ -310,9 +319,6 @@
   </url><url>
     <loc>https://www.mizouzie.dev/articles/new-side-project-ai-as-a-creator/</loc>
     <lastmod>2023-02-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.mizouzie.dev/tags/github/</loc>
-    <lastmod>2023-02-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/projects/go-input-gist/</loc>
     <lastmod>2023-02-18T00:00:00+00:00</lastmod>

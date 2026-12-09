@@ -11,10 +11,10 @@ related:
     url: https://www.mizouzie.dev/projects/go-input-gist/index.md
   - title: "Blade Trick Randomiser"
     url: https://www.mizouzie.dev/projects/blade-trick-randomiser/index.md
+  - title: "Automate Hugo Site Publication to GitHub Pages"
+    url: https://www.mizouzie.dev/articles/automate-hugo-site-publication-to-github-pages/index.md
   - title: "Tum | Modo | Postea"
     url: https://www.mizouzie.dev/articles/then-now-after/index.md
-  - title: "MySQL Database Migration to a Remote Server from a .gz mysqldump file"
-    url: https://www.mizouzie.dev/articles/mysql-database-migration-to-remote-server-from-gz-file/index.md
 ---
 
 # Enkle Word Game

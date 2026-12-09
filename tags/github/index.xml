@@ -12,9 +12,16 @@
 			<copyright>made by MizouziE</copyright>
 		
 		
-			<lastBuildDate>Sat, 18 Feb 2023 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 10 Dec 2025 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.mizouzie.dev/tags/github/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Automate Hugo Site Publication to GitHub Pages</title>
+				<link>https://www.mizouzie.dev/articles/automate-hugo-site-publication-to-github-pages/</link>
+				<pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/articles/automate-hugo-site-publication-to-github-pages/</guid>
+				<description>How to automatically publish a Hugo site from a private repo to GitHub Pages for free</description>
+			</item>
 			<item>
 				<title>Go CLI User Input Experiment</title>
 				<link>https://www.mizouzie.dev/projects/go-input-gist/</link>
