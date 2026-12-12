@@ -5,6 +5,8 @@ date: 2022-04-20
 description: "My first impression when using a third party tool to speed up the development process of a Laravel web app."
 tags: ["web dev","laravel","livewire","alpineJS"]
 related:
+  - title: "Surviving the APHPocalypse"
+    url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Why Do My Pull Requests All Get Rejected?"
     url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
   - title: "Laravel Live London 2026 Takeaways"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/how-to-test-protected-functions-with-phpunit/index.md
   - title: "Undefined type 'Spatie\\Permission\\Models\\' . 'Permission' | 'Role' | 'HasRoles'"
     url: https://www.mizouzie.dev/articles/undefined-type-spatie-permission/index.md
-  - title: "How to Unlock Formkit Multistep forms on a Laravel Inertia app with Vue 3"
-    url: https://www.mizouzie.dev/articles/how-to-unlock-formkit-multistep-forms-on-laravel-inertia-app-with-vue-3/index.md
 ---
 
 # Why I'm glad I used QuickAdminPanel today

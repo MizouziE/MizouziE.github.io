@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>Surviving the APHPocalypse | web with mizouzie</title>
+<meta name="keywords" content="laravel, PHP, web dev, artificial intelligence, security" />
+<script src="https://cdn.jsdelivr.net/gh/manucaralmo/GlowCookies@3.1.7/src/glowCookies.min.js"></script>
+<script>
+    glowCookies.start('en', { 
+        style: 2,
+        analytics: "G-3GS3F0HJ0N", 
+        hideAfterClick: true,
+        policyLink: '/privacy-policy',
+        bannerDescription: '<p align="center">As I am a web developer, I use cookies to learn about ways to make this site better, nothing sinister.</p><br><p align="center">However, feel free to disable them here.</p>',
+        bannerLinkText: '<p align="center">Read Privacy policy<p>',
+        bannerHeading: '<h2 align="center">Cookies</h2>',
+        acceptBtnText: 'Accept',
+        acceptBtnColor: '#097969',
+        acceptBtnBackground: '#ECFFDC',
+        rejectBtnText: 'Disable',
+        rejectBtnBackground: '#cd5c5c',
+        rejectBtnColor: '#880808'
+    });
+</script>
+<meta name="google-site-verification" content="psw8-5863N9APj0ZK5Lg3BMygE0vQEYIB7q2uJq-FPo" />
+<meta property="og:image" content="https://www.mizouzie.dev/images/aphpocalypse-now-redux.png">
+<meta property="og:image:width" content="1017">
+<meta property="og:image:height" content="1547">
+<meta property="og:title" content="Surviving the APHPocalypse | web with mizouzie">
+<meta name="og:description" content="How a year of groundwork made PHP2Shell a non-event, and what our security review found after">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/">
+<meta property="twitter:title" content="Surviving the APHPocalypse | web with mizouzie">
+<meta name="twitter:description" content="How a year of groundwork made PHP2Shell a non-event, and what our security review found after">
+<meta property="twitter:image" content="https://www.mizouzie.dev/images/aphpocalypse-now-redux.png">
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:site" content="@mizouzie">
+<meta property="twitter:creator" content="@mizouzie">
+<meta name="description" content="How a year of groundwork made PHP2Shell a non-event, and what our security review found after">
+<meta name="author" content="Sam Anglin">
+<link rel="canonical" href="https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/" />
+      <link rel="stylesheet" href="/css/about.min.18edcb8cec83177e608ae70124de05a34b3f1d26ce8278837b62a6641e537bdf.css" integrity="sha256-GO3LjOyDF35giucBJN4Fo0s/HSbOgniDe2KmZB5Te98=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/code-blocks.min.14f90cca99e3382631c3f0f81c55f6522a065b2d92f1ec496eeda196cd90cbc9.css" integrity="sha256-FPkMypnjOCYxw/D4HFX2UioGWy2S8exJbu2hls2Qy8k=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/custom.min.722ce597efeb832fc1a77a046ecaa6c774618e0435ee24264823847607d615a4.css" integrity="sha256-cizll&#43;/rgy/Bp3oEbsqmx3RhjgQ17iQmSCOEdgfWFaQ=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/share-buttons.min.0ec86ea02de65aaad22a24618a496f925c7f09bad5044990846c4c9d46d3f6aa.css" integrity="sha256-DshuoC3mWqrSKiRhiklvklx/CbrVBEmQhGxMnUbT9qo=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/root.min.994d0df59cbbb274873be2cd057fcd793d78e659e7b548c0cf1c420d4100cec7.css" integrity="sha256-mU0N9Zy7snSHO&#43;LNBX/NeT145lnntUjAzxxCDUEAzsc=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/bundle.min.e735cd1c41e6b7ba15433438fa484f2804322027ee8348fcff2adbf14976ce28.css" integrity="sha256-5zXNHEHmt7oVQzQ4&#43;khPKAQyICfug0j8/yrb8Ul2zig=" crossorigin="anonymous">
+
+      <script src="/js/main.a67363d931941ba3c0feb9ff74a8e824a37f8a1623f7eabd23a0fc4e7a4919fc.js" integrity="sha256-pnNj2TGUG6PA/rn/dKjoJKN/ihYj9&#43;q9I6D8TnpJGfw=" crossorigin="anonymous"></script>
+      <script src="/js/bundle.cc8ae9952dbfb731affafabdf26e5c60a6910047ff59ccdeaf1daebaa26c8830.js" integrity="sha256-zIrplS2/tzGv&#43;vq98m5cYKaRAEf/Wczerx2uuqJsiDA=" crossorigin="anonymous"></script><script defer src="/js/search/flexsearch.compact.3928d3d2172bc0b5f75d9458fb9255f0befce1c7239ba6e5d2c58ed4b82c2073.js" integrity="sha256-OSjT0hcrwLX3XZRY&#43;5JV8L784ccjm6bl0sWO1LgsIHM="></script>
+<script defer src="/js/search/search.221545f425507db36bacce69b81457d3a83ecea5140ee7ecb6fc130736d5021f.js" integrity="sha256-IhVF9CVQfbNrrM5puBRX06g&#43;zqUUDufstvwTBzbVAh8="></script>
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="icon" href="https://www.mizouzie.dev/images/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://www.mizouzie.dev/images/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://www.mizouzie.dev/images/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://www.mizouzie.dev/images/apple-touch-icon.png">
+<link rel="mask-icon" href="https://www.mizouzie.dev/images/apple-touch-icon.png">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" type="text/markdown" href="https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md">
+<link rel="describedby" href="https://www.mizouzie.dev/llms.txt">
+<link rel="alternate" hreflang="en" href="https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/" />
+
+</head>
+<body class="notransition">
+  <div id="container">
+    <header id="main-header"><div role="navigation" aria-label="Main">
+  <div class="nav-left">
+    <a href="https://www.mizouzie.dev/" style="color: inherit;">web with mizouzie</a>
+  </div>
+  <div class="nav-right">
+    <div style="position:absolute;width:0px;height:0px;">
+      <div id="nav-dropdown-menu" class="hidden" href="#">
+    <div class="nav-item">
+      <a href="/articles/"
+      >Articles</a>
+    </div>
+    <div class="nav-item">
+      <a href="/categories/"
+      >Categories</a>
+    </div>
+    <div class="nav-item">
+      <a href="/projects/"
+      >Projects</a>
+    </div>
+    <div class="nav-item">
+      <a href="/tldr/"
+      >tl;dr</a>
+    </div>
+    <div class="nav-item">
+      <a href="/contact/"
+      >Contact</a>
+    </div>
+</div>
+    </div>
+    <a id="nav-dropdown-button" href="#"><svg width="20px" height="20px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</a>
+    <div id="nav-menu">
+    <div class="nav-item">
+      <a href="/articles/"
+      >Articles</a>
+    </div>
+    <div class="nav-item">
+      <a href="/categories/"
+      >Categories</a>
+    </div>
+    <div class="nav-item">
+      <a href="/projects/"
+      >Projects</a>
+    </div>
+    <div class="nav-item">
+      <a href="/tldr/"
+      >tl;dr</a>
+    </div>
+    <div class="nav-item">
+      <a href="/contact/"
+      >Contact</a>
+    </div>
+</div>
+    <a id="theme-switcher" href="#">
+<svg class="light-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 3V4M12 20V21M4 12H3M6.31412 6.31412L5.5 5.5M17.6859 6.31412L18.5 5.5M6.31412 17.69L5.5 18.5001M17.6859 17.69L18.5 18.5001M21 12H20M16 12C16 14.2091 14.2091 16 12 16C9.79086 16 8 14.2091 8 12C8 9.79086 9.79086 8 12 8C14.2091 8 16 9.79086 16 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+<svg class="dark-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.32031 11.6835C3.32031 16.6541 7.34975 20.6835 12.3203 20.6835C16.1075 20.6835 19.3483 18.3443 20.6768 15.032C19.6402 15.4486 18.5059 15.6834 17.3203 15.6834C12.3497 15.6834 8.32031 11.654 8.32031 6.68342C8.32031 5.50338 8.55165 4.36259 8.96453 3.32996C5.65605 4.66028 3.32031 7.89912 3.32031 11.6835Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</a>
+  </div>
+</div>
+</header>
+    <div class="flex grow">
+      <div id="main-pane">
+        <main id="main-content"><div class="single-header">
+<ol class="breadcrumbs" itemscope itemtype="https://schema.org/BreadcrumbList">
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="https://www.mizouzie.dev/">
+        <span itemprop="name">Home</span>
+      </a>
+      <meta itemprop="position" content='1' />
+    </li>
+    <span>&nbsp»&nbsp</span>
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a itemprop="item" href="https://www.mizouzie.dev/articles/">
+        <span itemprop="name">Articles</span>
+      </a>
+      <meta itemprop="position" content='2' />
+    </li>
+    <span>&nbsp»&nbsp</span>
+</ol>
+<h1>Surviving the APHPocalypse</h1><time class="dim" datetime="2026-12-09T00:00:00&#43;00:00">December 9, 2026</time><div class="term-container"><div class="tag">
+        <a href="https://www.mizouzie.dev/tags/laravel/">#laravel</a>
+      </div><div class="tag">
+        <a href="https://www.mizouzie.dev/tags/php/">#PHP</a>
+      </div><div class="tag">
+        <a href="https://www.mizouzie.dev/tags/web-dev/">#web dev</a>
+      </div><div class="tag">
+        <a href="https://www.mizouzie.dev/tags/artificial-intelligence/">#artificial intelligence</a>
+      </div><div class="tag">
+        <a href="https://www.mizouzie.dev/tags/security/">#security</a>
+      </div></ol></div>
+  <section class="page-section"><img loading="lazy"
+    src="/images/aphpocalypse-now-redux_hu_1b8180438cf5ab4c.webp"
+    
+    width="368"
+    height="560"
+    
+    alt="APHPocalypse Now Redux"
+    />
+<h2 id="21-october">21 October</h2>
+<p>PHP shipped emergency patches for PHP2Shell (the APHPocalypse, as I&rsquo;ve been calling it, mostly to myself) and within hours people were scanning the internet for servers that hadn&rsquo;t caught up yet. Some organisations, <a href="https://www.theregister.com/security/2026/10/22/php2shell-puts-dozens-of-uk-government-services-out-of-service/5304840">governments among them</a>, took their sites offline while they waited to patch. We didn&rsquo;t have to. The app I work on, a Laravel platform that a large UK retailer relies on every single day, stayed up the whole time.</p>
+<p>I&rsquo;d love to tell you that was down to something clever we did that week. It wasn&rsquo;t. Our hosting, Laravel Cloud, was <a href="https://laravel-news.com/php-critical-security-release">working directly with the PHP Foundation</a> and got a heads up the evening before the patches went public. They told us exactly what would happen in the run up, then <a href="https://laravel.com/blog/php-critical-vulnerability-response-updates">did exactly that</a>. What we <em>had</em> done was spend the year before getting off our old hosting and onto theirs.</p>
+<p>So this post is about that groundwork, and about the week long security review we ran straight afterwards (mostly with Claude Code) to check whether &ldquo;we&rsquo;re fine&rdquo; was actually true, or just something we were telling ourselves.</p>
+<h2 id="why-php2shell-was-so-nasty">Why PHP2Shell was so nasty</h2>
+<p>Most vulnerabilities live in application code, which means your own validation, auth and middleware at least get a chance to stop a bad request before it does any damage. PHP2Shell lived in the PHP engine itself. Two memory safety bugs (CVE-2026-109618 and CVE-2026-109619) could be triggered while PHP was still parsing the request, before a single line of your app had even run. No login needed. The affected versions went all the way back to PHP 5.4&hellip; which covers an awful lot of the internet.</p>
+<p>The fixes landed in <a href="https://www.php.net/ChangeLog-8.php#8.5.12">8.5.12</a>, <a href="https://www.php.net/ChangeLog-8.php#8.4.27">8.4.27</a>, <a href="https://www.php.net/ChangeLog-8.php#8.3.36">8.3.36</a> and <a href="https://www.php.net/ChangeLog-8.php#8.2.35">8.2.35</a>. <a href="https://f5.com/labs/articles/php2shell-exploitation-attempts-observed">F5 Labs</a> saw thousands of exploit attempts within the first day, and <a href="https://socradar.io/blog/php2shell-exploit-tooling-attacker-server/">exploit tooling</a> probing for multipart upload progress behaviour turned up not long after. Around the same time, news broke about the <a href="https://www.helpnetsecurity.com/2026/10/21/emudhra-certificates-private-keys-compromised/">eMudhra certificate problem</a>, which was a handy reminder that the certificates your app trusts on the way <em>out</em> matter just as much as whatever is coming in.</p>
+<p>PHP2Shell itself was <a href="https://www.theregister.com/security/2026/10/22/php2shell-puts-dozens-of-uk-government-services-out-of-service/5304840">found with the help of frontier AI models</a>, and that&rsquo;s a big part of why we turned the same kind of tools on ourselves. If they can find holes in PHP, they can <em>probably</em> find a few in our app too.</p>
+<h2 id="the-first-few-days">The first few days</h2>
+<p>Unexciting&hellip; which was the whole point.</p>
+<p>Laravel Cloud patched the PHP runtime for us, kept us informed beforehand and delivered exactly what they said they would. We also asked them about PHP&rsquo;s <code>session.upload_progress</code> setting, seeing as the exploits were probing for upload progress behaviour, and they&rsquo;d already looked into it and confirmed no changes were needed. Cloudflare, which comes bundled with Laravel Cloud, gave us <a href="https://laravel.com/blog/php-nodejs-vulnerabilities-post-mortem">an extra layer of protection</a> in the hours before the patch went live.</p>
+<p>Our part was keeping our own development and CI images in step, and using the breathing room to take a harder look at ourselves. Here&rsquo;s roughly how it went;</p>
+<table>
+	<thead>
+			<tr>
+					<th>When</th>
+					<th>What happened</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>20 Oct, evening</td>
+					<td>Team alerted to the eMudhra certificate authority compromise, and an internal advisory created for the PHP vulnerabilities</td>
+			</tr>
+			<tr>
+					<td>21 Oct, morning</td>
+					<td>Work on the eMudhra certificate problem started, Cloudflare mitigations researched, and Laravel Cloud confirmed patches for both issues were coming with no downtime</td>
+			</tr>
+			<tr>
+					<td>21 Oct, afternoon</td>
+					<td>PHP patches went live on production, with no downtime</td>
+			</tr>
+			<tr>
+					<td>21 Oct, late afternoon</td>
+					<td>Internal Docker images, development tooling and team laptops updated, and the affected eMudhra root certificates confirmed removed from our systems</td>
+			</tr>
+			<tr>
+					<td>21 Oct, end of the day</td>
+					<td>Patches independently confirmed, and request logs from the announcement up to the patch checked, with nothing suspicious found</td>
+			</tr>
+			<tr>
+					<td>22 Oct</td>
+					<td>Docker and CI images set to follow PHP 8.4 so patches arrive automatically, image updates moved from monthly to weekly, a Cross-Origin-Opener-Policy header added and local Docker ports bound to localhost</td>
+			</tr>
+			<tr>
+					<td>23 Oct</td>
+					<td>Session encryption evaluated, and file upload validation tightened on the server side</td>
+			</tr>
+			<tr>
+					<td>26 Oct</td>
+					<td>Recon for the deep security review began</td>
+			</tr>
+	</tbody>
+</table>
+<p>The image change is the one I&rsquo;d point other teams at. Pinning to an exact patch version <em>feels</em> safe, but it means someone has to notice every single release and go and bump it. Following the minor version means the next fix just turns up on its own. Much less faff.</p>
+<h2 id="a-year-of-groundwork">A year of groundwork</h2>
+<p>The reason it was so boring is that all the hard work happened in the twelve months before. The app has been up and running for well over a decade (I&rsquo;ve <a href="/articles/then-now-after/">written about that before</a>), and at Laracon EU in February 2025 we set ourselves the target of moving it to Laravel Cloud. That turned out to be two big pieces of work.</p>
+<p>The first was the hosting itself. We were on a bare bones host where we&rsquo;d had to handle pretty much everything ourselves, and moving off it meant unpicking all of that.</p>
+<p>The second was the task jobs. Because of that hosting, a lot of our background work was managed in code. Every task job ran inside a worker class that was basically a <code>while (true)</code> loop, which kept itself alive and restarted itself if anything happened to the worker process. It did its job for years, but Laravel&rsquo;s queues handle all of that properly these days, so we rewrote the task jobs as queued jobs that are designed to fail and retry cleanly. Strictly speaking, that <em>probably</em> wasn&rsquo;t a blocker for the move. We value our sanity, so we did it first anyway.</p>
+<p>Being on the framework&rsquo;s own platform, with support we actually trust, has turned out to be a good call. Our previous host had its services offline until 9pm that evening, and had been holding us back on PHP 8.4, whereas Laravel Cloud let us move to 8.5 in the middle of the review itself. Without all that, a platform managed patch simply wouldn&rsquo;t have been on the table.</p>
+<p>A big shout out here to my colleague <a href="https://github.com/jackbayliss">Jack Bayliss</a>. Remember the guy I mentioned in <a href="/articles/why-do-my-pull-requests-all-get-rejected/">my post about rejected PRs</a>, sitting in 15th place for contributions to the framework? That&rsquo;s Jack, and he&rsquo;s only gone and climbed since. We pushed the envelope so hard and for so long that he&rsquo;s become one of Laravel&rsquo;s leading contributors along the way, second only to Taylor over the past year. <strong>Incredible</strong> work from him. If you build with Laravel, there&rsquo;s a fair chance you&rsquo;ve benefited from that push without even knowing it.</p>
+<p>The rest is just how the team works day to day, and none of it was built with PHP2Shell in mind either. The gist is;</p>
+<ul>
+<li>A fast CI pipeline we actually trust, with a parallel test suite on Paratest, browser tests with Dusk, and static analysis on every pull request. When a patch lands, &ldquo;did this break anything?&rdquo; gets answered in minutes rather than by crossing our fingers.</li>
+<li>A test that snapshots the gate on every one of our roughly 260 routes, so if a route ever loses its permission check, it shows up as a diff in review.</li>
+<li>Locked down GitHub Actions workflows, checked by zizmor and actionlint on every change (I&rsquo;m saving zizmor for its own post).</li>
+<li>Dependabot with cooldowns, so updates arrive daily but wait a few days after release before we take them. That protects us from a hijacked release without leaving us stale.</li>
+<li>An automated ZAP scan that runs weekly and reports straight to the team.</li>
+<li>Sensible defaults in the app itself, like a nonce based content security policy, a strict server side password policy with expiry, and an IP allow list on customer accounts.</li>
+</ul>
+<p>If I had to boil this whole post down to one thing, it&rsquo;d be this; the day a big vulnerability drops is the <em>worst</em> possible day to find out your deploy pipeline is slow, flaky or scary. Funnily enough, ours has only got faster since.</p>
+<h2 id="recon-first">Recon first</h2>
+<p>With the patch out, we paused the usual sprint to check our confidence was actually earned. Before anyone reviewed anything, I asked Claude to map out the app and its attack surface, and I was explicit that this was reconnaissance, not the review itself.</p>
+<p>The ground rules mattered more than the prompt, if I&rsquo;m honest. It was read only, so no edits, no migrations, no database writes and no querying table contents. It had to refer to secrets by name and never print a value. Anything inferred rather than confirmed had to be marked as such, and anything that looked like a real vulnerability went into a &ldquo;noticed in passing&rdquo; list instead of turning into a rabbit hole (I know all about rabbit holes). It split the work across subagents and came back with a profile of the app covering entry points, auth, data, files, config, supply chain and existing safeguards, plus a proposed way to split the review into areas.</p>
+<p>Then I had it cross check that profile against our own handbook, and that second pass changed a <em>lot</em>. One issue dropped from high to low once we confirmed the dev only routes it relied on are never installed in production. Others went up, because the handbook showed where a piece of data ended up and who could read it. It also showed that the security overview we share with our customer was reaching the end of its useful lifetime.</p>
+<p>We triaged the lot into three tiers. Tier 1 got fixed immediately, Tier 2 became issues, and Tier 3 was documentation and decisions. That shaped the deep review into ten areas, each sized for one person in a day or two, so about 13 to 14 person days in total.</p>
+<h2 id="running-the-review-with-claude-code">Running the review with Claude Code</h2>
+<p>Each area had its own checklist and its own prompt, and every prompt started by reading a shared set of ground rules. Feel free to steal them;</p>
+<ol>
+<li>Don&rsquo;t change application code. The only thing you may add is tests that demonstrate a suspected issue.</li>
+<li>Don&rsquo;t touch data. No migrations, no writes, nothing against anything except a local database.</li>
+<li>Never print a secret. Refer to it by name only.</li>
+<li>Don&rsquo;t re-report what&rsquo;s already known, but do say if its planned fix looks incomplete.</li>
+<li>A suspected issue isn&rsquo;t a finding until it&rsquo;s reproduced, either with a failing test or with exact instructions for a person to check the live system.</li>
+<li>If anything looks critical, say so at the very top.</li>
+</ol>
+<p>Rules 2 and 3 aren&rsquo;t new, to be fair. We&rsquo;re super careful about data integrity, and there are lots of rules, separations and checks in place to make sure customer data is never anywhere near something an LLM can read, even by mistake. Never printing a secret is a standing rule too. I spelled them out at the top of every prompt anyway, because I&rsquo;ve lost count of the times Claude has told me &ldquo;sorry, my mistake&rdquo;&hellip; so call it being overly careful.</p>
+<p>Rule 5 did the heavy lifting. Agent output was treated as leads, never findings. Each confirmed issue came with a failing test on a dedicated branch, so the fix and its proof could ship together. During triage, several issues that looked high priority turned out not to be real once tested, and two that looked routine actually were. Without that rule, we&rsquo;d have ended up with a big pile of very confident rubbish.</p>
+<p>The ground rules paid off in a way I didn&rsquo;t expect, too. The supply chain agent ran <code>which</code> on one of my shell aliases and found a GitHub token sitting right there in the output. Mine. I&rsquo;d defined the alias in double quotes, so my shell expanded the token&rsquo;s environment variable when the alias was created and stored the actual value inside it. Anything that read the alias could see it. The agent reported it without repeating the value, and I rotated the token straight away. The proper fix is not having secrets sitting on our laptops at all, so pulling them from a password manager on the command line, only when they&rsquo;re needed, is on the list. Your laptop is part of your attack surface too&hellip; embarrassingly so, in my case &#x1f648;</p>
+<h3 id="what-would-i-do-differently">What would I do differently?</h3>
+<p>My first move was to start one agent per area, all ten at once, on the biggest model. They chewed through over 90% of my usage limit before any of them had even finished reading the code. Not my finest moment &#x1f605;</p>
+<p>So I paused everything and changed tack. The areas that are mostly checklists and config (developer access, supply chain, platform, integrations, output encoding and sensitive data) ran one at a time on a smaller model. The areas that need real reasoning about code paths (authorisation, authentication, file handling, search and our automated rules) got the bigger model, again one at a time, with me nervously checking my usage before each one. Not to save money, I just really didn&rsquo;t want to hit the cap and have to stop working.</p>
+<p>The smaller model was fine where the reproduce rule could catch its mistakes. The catch is that the rule protects you from false positives, not from what a model <em>misses</em>. So for those areas I read the coverage notes a lot more sceptically. If an agent tells me it found nothing, I want to see the list of what it actually looked at before I believe it.</p>
+<p>Once the reports were in, I broke the agreed findings up myself and raised each one as its own GitHub issue under a single parent, so the team could review them and pick them up like any other work.</p>
+<h2 id="so-how-secure-were-we">So, how secure were we?</h2>
+<p>Pretty secure, as it turns out. And a bit more so now. The deep review across all ten areas found nothing critical or high, and most of the medium findings were already being worked on before we started looking.</p>
+<p>The recon did turn up a couple of serious things though, and I don&rsquo;t want to pretend otherwise. Passwords could end up in request logs, and old private keys were still sitting in git history. Those went straight to the top of the queue and were fixed separately from the review. The keys were either confirmed as already rotated or rotated as a precaution. I&rsquo;d rather tell you that than claim a clean sheet, and honestly, finding exactly this sort of thing is the reason you review your security when you think you&rsquo;re fine.</p>
+<p>The two mediums I like best are good examples of bugs no scanner would ever find;</p>
+<ul>
+<li>The IP allow list was only checked at login, so a session cookie stolen from an allowed IP worked from anywhere afterwards. It now checks on every request, with the ranges cached so it costs next to nothing.</li>
+<li>Changing your password skipped the reuse check. The rule looked the user up by the email in the request, and the change password form never sent one, so the check just quietly passed. You could &ldquo;change&rdquo; to your current password every time it expired and never <em>really</em> change it.</li>
+</ul>
+<p>Then there was the weird one, and this one&rsquo;s on us. We keep our config files as bare as possible and put the defaults we actually want straight into the <code>env()</code> helper. We had set the session driver that way, defaulting to Redis, and seeing as we never set <code>SESSION_DRIVER</code> ourselves, the assumption was that the default was what we were running. When I first looked at session encryption, though, I&rsquo;d checked and found the driver set to cookie in Laravel Cloud&rsquo;s secrets, which sit separately from the environment variables. Cookie sessions are already encrypted, so I decided we didn&rsquo;t need it. Simple. It wasn&rsquo;t that nobody checked. We had. We just came away with two different pictures of the same setting and didn&rsquo;t realise until later. Once it clicked, we corrected it on the platform and in our own config, and switched session encryption on to match. With sessions held on the server, logging out properly ends a session, rather than relying on a cookie the server can&rsquo;t take back. If you lean on <code>env()</code> defaults like we do, check what your platform sets for you, because your default only kicks in when nothing else has set the value first.</p>
+<p>The rest of the work fell into a handful of areas;</p>
+<ul>
+<li>Authentication and session handling</li>
+<li>Keeping sensitive data out of logs</li>
+<li>Encrypting stored personal data</li>
+<li>File uploads and automated file transfers</li>
+<li>Database and platform configuration</li>
+<li>The build and deployment pipeline</li>
+<li>Keeping developer machines and access tight</li>
+<li>Bringing the documentation back in line with reality</li>
+</ul>
+<p>In total we raised around 50 issues, counting older ones we folded in along the way, and at the time of writing well over half are closed. The rest include process changes, such as settling how long we keep request logs and recording the decisions behind our build inputs, and bringing our documentation back in line with reality, which only drifted so far because of our marathon to modernise the app in the first place. They&rsquo;re on a hardening plan for this quarter and already being worked through.</p>
+<h2 id="a-checklist-obviously">A checklist, obviously</h2>
+<p>I <a href="/tldr/the-checklist-manifesto/">reviewed The Checklist Manifesto</a> on here earlier in the year, so it&rsquo;d be rude not to end with one;</p>
+<ul>
+<li><input disabled="" type="checkbox"> Could you ship a PHP patch to production today, through your normal pipeline, without anyone holding their breath?</li>
+<li><input disabled="" type="checkbox"> Do your images follow a minor version, so patch releases arrive without someone having to notice them first?</li>
+<li><input disabled="" type="checkbox"> Does every workflow start with no permissions, and is every third party action pinned to a commit SHA?</li>
+<li><input disabled="" type="checkbox"> Do your dependency updates have a cooldown, and do <code>composer audit</code> and your JS audit run in CI?</li>
+<li><input disabled="" type="checkbox"> Is every route&rsquo;s gate recorded somewhere a reviewer will see it change?</li>
+<li><input disabled="" type="checkbox"> Do you know which of your settings come from your platform&rsquo;s defaults rather than your own config?</li>
+<li><input disabled="" type="checkbox"> What can one stolen developer laptop or token reach, and is it more than it needs to?</li>
+<li><input disabled="" type="checkbox"> Patching stops the next attack, but have you checked you weren&rsquo;t already compromised? We went through our request logs for the window between the announcement and the patch.</li>
+<li><input disabled="" type="checkbox"> If you use AI agents for security reviews, does every finding need a failing test before it counts?</li>
+</ul>
+<h2 id="where-that-leaves-us">Where that leaves us</h2>
+<p>In a good place, and with a plan to keep it that way. Since the review we&rsquo;ve also <a href="/articles/whats-the-point-of-all-the-static-analysis/">bumped PHPStan up a level</a> and pushed test coverage further. We&rsquo;ll keep reading advisories as they land, keep the platform current and keep the automated checks running.</p>
+<p>Honestly, the review didn&rsquo;t really change how we work. It just proved the way we already worked was worth the effort. That was a bit of a pat on the back, and after the marathon of the last year, we&rsquo;ll take it.</p>
+<div class="footer-copyright">
+      <div class="footer">
+        <h4>Share this Post:</h4>
+
+<div class="share-buttons">
+    <a target="_blank" rel="noopener noreferrer" aria-label="share Surviving the APHPocalypse on twitter"
+        href="https://twitter.com/intent/tweet/?text=Surviving%20the%20APHPocalypse&amp;url=https%3a%2f%2fwww.mizouzie.dev%2farticles%2fsurviving-the-aphpocalypse%2f">
+        <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve">
+            <path
+                d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-253.927,424.544c135.939,0 210.268,-112.643 210.268,-210.268c0,-3.218 0,-6.437 -0.153,-9.502c14.406,-10.421 26.973,-23.448 36.935,-38.314c-13.18,5.824 -27.433,9.809 -42.452,11.648c15.326,-9.196 26.973,-23.602 32.49,-40.92c-14.252,8.429 -30.038,14.56 -46.896,17.931c-13.487,-14.406 -32.644,-23.295 -53.946,-23.295c-40.767,0 -73.87,33.104 -73.87,73.87c0,5.824 0.613,11.494 1.992,16.858c-61.456,-3.065 -115.862,-32.49 -152.337,-77.241c-6.284,10.881 -9.962,23.601 -9.962,37.088c0,25.594 13.027,48.276 32.95,61.456c-12.107,-0.307 -23.448,-3.678 -33.41,-9.196l0,0.92c0,35.862 25.441,65.594 59.311,72.49c-6.13,1.686 -12.72,2.606 -19.464,2.606c-4.751,0 -9.348,-0.46 -13.946,-1.38c9.349,29.426 36.628,50.728 68.965,51.341c-25.287,19.771 -57.164,31.571 -91.8,31.571c-5.977,0 -11.801,-0.306 -17.625,-1.073c32.337,21.15 71.264,33.41 112.95,33.41Z" />
+        </svg>
+    </a>
+    <a target="_blank" rel="noopener noreferrer" aria-label="share Surviving the APHPocalypse on linkedin"
+        href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3a%2f%2fwww.mizouzie.dev%2farticles%2fsurviving-the-aphpocalypse%2f&amp;title=Surviving%20the%20APHPocalypse&amp;summary=Surviving%20the%20APHPocalypse&amp;source=https%3a%2f%2fwww.mizouzie.dev%2farticles%2fsurviving-the-aphpocalypse%2f">
+        <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve">
+            <path
+                d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-288.985,423.278l0,-225.717l-75.04,0l0,225.717l75.04,0Zm270.539,0l0,-129.439c0,-69.333 -37.018,-101.586 -86.381,-101.586c-39.804,0 -57.634,21.891 -67.617,37.266l0,-31.958l-75.021,0c0.995,21.181 0,225.717 0,225.717l75.02,0l0,-126.056c0,-6.748 0.486,-13.492 2.474,-18.315c5.414,-13.475 17.767,-27.434 38.494,-27.434c27.135,0 38.007,20.707 38.007,51.037l0,120.768l75.024,0Zm-307.552,-334.556c-25.674,0 -42.448,16.879 -42.448,39.002c0,21.658 16.264,39.002 41.455,39.002l0.484,0c26.165,0 42.452,-17.344 42.452,-39.002c-0.485,-22.092 -16.241,-38.954 -41.943,-39.002Z" />
+        </svg>
+    </a>
+    <a target="_blank" rel="noopener noreferrer" aria-label="share Surviving the APHPocalypse on reddit"
+        href="https://reddit.com/submit?url=https%3a%2f%2fwww.mizouzie.dev%2farticles%2fsurviving-the-aphpocalypse%2f&title=Surviving%20the%20APHPocalypse">
+        <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve">
+            <path
+                d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-3.446,265.638c0,-22.964 -18.616,-41.58 -41.58,-41.58c-11.211,0 -21.361,4.457 -28.841,11.666c-28.424,-20.508 -67.586,-33.757 -111.204,-35.278l18.941,-89.121l61.884,13.157c0.756,15.734 13.642,28.29 29.56,28.29c16.407,0 29.706,-13.299 29.706,-29.701c0,-16.403 -13.299,-29.702 -29.706,-29.702c-11.666,0 -21.657,6.792 -26.515,16.578l-69.105,-14.69c-1.922,-0.418 -3.939,-0.042 -5.585,1.036c-1.658,1.073 -2.811,2.761 -3.224,4.686l-21.152,99.438c-44.258,1.228 -84.046,14.494 -112.837,35.232c-7.468,-7.164 -17.589,-11.591 -28.757,-11.591c-22.965,0 -41.585,18.616 -41.585,41.58c0,16.896 10.095,31.41 24.568,37.918c-0.639,4.135 -0.99,8.328 -0.99,12.576c0,63.977 74.469,115.836 166.33,115.836c91.861,0 166.334,-51.859 166.334,-115.836c0,-4.218 -0.347,-8.387 -0.977,-12.493c14.564,-6.47 24.735,-21.034 24.735,-38.001Zm-119.474,108.193c-20.27,20.241 -59.115,21.816 -70.534,21.816c-11.428,0 -50.277,-1.575 -70.522,-21.82c-3.007,-3.008 -3.007,-7.882 0,-10.889c3.003,-2.999 7.882,-3.003 10.885,0c12.777,12.781 40.11,17.317 59.637,17.317c19.522,0 46.86,-4.536 59.657,-17.321c3.016,-2.999 7.886,-2.995 10.885,0.008c3.008,3.011 3.003,7.882 -0.008,10.889Zm-5.23,-48.781c-16.373,0 -29.701,-13.324 -29.701,-29.698c0,-16.381 13.328,-29.714 29.701,-29.714c16.378,0 29.706,13.333 29.706,29.714c0,16.374 -13.328,29.698 -29.706,29.698Zm-160.386,-29.702c0,-16.381 13.328,-29.71 29.714,-29.71c16.369,0 29.689,13.329 29.689,29.71c0,16.373 -13.32,29.693 -29.689,29.693c-16.386,0 -29.714,-13.32 -29.714,-29.693Z" />
+        </svg>
+    </a>
+    <a target="_blank" rel="noopener noreferrer" aria-label="share Surviving the APHPocalypse on facebook"
+        href="https://facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.mizouzie.dev%2farticles%2fsurviving-the-aphpocalypse%2f">
+        <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve">
+            <path
+                d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-106.468,0l0,-192.915l66.6,0l12.672,-82.621l-79.272,0l0,-53.617c0,-22.603 11.073,-44.636 46.58,-44.636l36.042,0l0,-70.34c0,0 -32.71,-5.582 -63.982,-5.582c-65.288,0 -107.96,39.569 -107.96,111.204l0,62.971l-72.573,0l0,82.621l72.573,0l0,192.915l-191.104,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Z" />
+        </svg>
+    </a>
+    <a target="_blank" rel="noopener noreferrer" aria-label="share Surviving the APHPocalypse on whatsapp"
+        href="https://api.whatsapp.com/send?text=Surviving%20the%20APHPocalypse%20-%20https%3a%2f%2fwww.mizouzie.dev%2farticles%2fsurviving-the-aphpocalypse%2f">
+        <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve">
+            <path
+                d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-58.673,127.703c-33.842,-33.881 -78.847,-52.548 -126.798,-52.568c-98.799,0 -179.21,80.405 -179.249,179.234c-0.013,31.593 8.241,62.428 23.927,89.612l-25.429,92.884l95.021,-24.925c26.181,14.28 55.659,21.807 85.658,21.816l0.074,0c98.789,0 179.206,-80.413 179.247,-179.243c0.018,-47.895 -18.61,-92.93 -52.451,-126.81Zm-126.797,275.782l-0.06,0c-26.734,-0.01 -52.954,-7.193 -75.828,-20.767l-5.441,-3.229l-56.386,14.792l15.05,-54.977l-3.542,-5.637c-14.913,-23.72 -22.791,-51.136 -22.779,-79.287c0.033,-82.142 66.867,-148.971 149.046,-148.971c39.793,0.014 77.199,15.531 105.329,43.692c28.128,28.16 43.609,65.592 43.594,105.4c-0.034,82.149 -66.866,148.983 -148.983,148.984Zm81.721,-111.581c-4.479,-2.242 -26.499,-13.075 -30.604,-14.571c-4.105,-1.495 -7.091,-2.241 -10.077,2.241c-2.986,4.483 -11.569,14.572 -14.182,17.562c-2.612,2.988 -5.225,3.364 -9.703,1.12c-4.479,-2.241 -18.91,-6.97 -36.017,-22.23c-13.314,-11.876 -22.304,-26.542 -24.916,-31.026c-2.612,-4.484 -0.279,-6.908 1.963,-9.14c2.016,-2.007 4.48,-5.232 6.719,-7.847c2.24,-2.615 2.986,-4.484 4.479,-7.472c1.493,-2.99 0.747,-5.604 -0.374,-7.846c-1.119,-2.241 -10.077,-24.288 -13.809,-33.256c-3.635,-8.733 -7.327,-7.55 -10.077,-7.688c-2.609,-0.13 -5.598,-0.158 -8.583,-0.158c-2.986,0 -7.839,1.121 -11.944,5.604c-4.105,4.484 -15.675,15.32 -15.675,37.364c0,22.046 16.048,43.342 18.287,46.332c2.24,2.99 31.582,48.227 76.511,67.627c10.685,4.615 19.028,7.371 25.533,9.434c10.728,3.41 20.492,2.929 28.209,1.775c8.605,-1.285 26.499,-10.833 30.231,-21.295c3.732,-10.464 3.732,-19.431 2.612,-21.298c-1.119,-1.869 -4.105,-2.99 -8.583,-5.232Z" />
+        </svg>
+    </a>
+</div>
+</div>
+    </div>
+  </section></main>
+        <footer id="main-footer"><div class="footer">
+  <a href="#">Scroll to Top</a>
+  <div class="footer-copyright">
+    <div class="dim">© 2026 Sam Anglin</div>
+    <div>
+      <a href="/privacy-policy">Privacy Policy</a> |
+      <a href="/about">About Me</a>
+    </div>
+  </div>
+</div>
+</footer>
+      </div><aside id="side-pane" class="side-sticky">
+<div class="side-details">
+    <span>3116 words</span>
+    <span>17 - 22 minutes read</span><div class="side-details-taxonomy">
+        <small>categories:
+          <span class="details-taxonomy"><a href="https://www.mizouzie.dev/categories/web-development">web development</a></span></small>
+      </div></div><h3>Table Of Contents</h3><nav id="TableOfContents">
+  <ul>
+    <li><a href="#21-october">21 October</a></li>
+    <li><a href="#why-php2shell-was-so-nasty">Why PHP2Shell was so nasty</a></li>
+    <li><a href="#the-first-few-days">The first few days</a></li>
+    <li><a href="#a-year-of-groundwork">A year of groundwork</a></li>
+    <li><a href="#recon-first">Recon first</a></li>
+    <li><a href="#running-the-review-with-claude-code">Running the review with Claude Code</a>
+      <ul>
+        <li><a href="#what-would-i-do-differently">What would I do differently?</a></li>
+      </ul>
+    </li>
+    <li><a href="#so-how-secure-were-we">So, how secure were we?</a></li>
+    <li><a href="#a-checklist-obviously">A checklist, obviously</a></li>
+    <li><a href="#where-that-leaves-us">Where that leaves us</a></li>
+  </ul>
+</nav><h3>Related</h3>
+    <ul><li><a href="/articles/why-do-my-pull-requests-all-get-rejected/">Why Do My Pull Requests All Get Rejected?</a></li><li><a href="/articles/laravel-live-london-2026-takeaways/">Laravel Live London 2026 Takeaways</a></li><li><a href="/articles/how-to-test-protected-functions-with-phpunit/">How to test protected functions with PHPUnit in your Laravel app</a></li><li><a href="/articles/undefined-type-spatie-permission/">Undefined type &#39;Spatie\Permission\Models\&#39; . &#39;Permission&#39; | &#39;Role&#39; | &#39;HasRoles&#39;</a></li><li><a href="/articles/whats-the-point-of-all-the-static-analysis/">What&#39;s the Point of All the Static Analysis</a></li></ul></aside></div>
+  </div>
+</body>
+</html>

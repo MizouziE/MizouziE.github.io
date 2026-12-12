@@ -5,6 +5,8 @@ date: 2023-05-13
 description: "An essential part of developing an app is testing your code. My preferred method of testing my Laravel code is using PHPUnit and this is how I use reflection to test those 'harder to reach' protected and private methods inside classes."
 tags: ["web dev","laravel","learning","PHP"]
 related:
+  - title: "Surviving the APHPocalypse"
+    url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Why Do My Pull Requests All Get Rejected?"
     url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
   - title: "Laravel Live London 2026 Takeaways"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/undefined-type-spatie-permission/index.md
   - title: "Common Function Comparisons in PHP"
     url: https://www.mizouzie.dev/articles/common-function-comparisons-in-php/index.md
-  - title: "If it doesn't make sense, build a little version"
-    url: https://www.mizouzie.dev/articles/build-a-little-version/index.md
 ---
 
 # How to test protected functions with PHPUnit in your Laravel app

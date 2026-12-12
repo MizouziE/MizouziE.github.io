@@ -5,6 +5,8 @@ date: 2026-06-20
 description: "A jam-packed couple of days with incredibly valuable talks throughout. Here is what I got out of it all."
 tags: ["laravel","web dev","PHP","career","Community"]
 related:
+  - title: "Surviving the APHPocalypse"
+    url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Why Do My Pull Requests All Get Rejected?"
     url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
   - title: "How to test protected functions with PHPUnit in your Laravel app"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/undefined-type-spatie-permission/index.md
   - title: "Send SMTP Mail from Hetzner Server with Firewall"
     url: https://www.mizouzie.dev/articles/send-smtp-mail-from-hetzner-server/index.md
-  - title: "3 things the best senior developers do"
-    url: https://www.mizouzie.dev/articles/best-senior-developer/index.md
 ---
 
 # Laravel Live London 2026 Takeaways

@@ -12,9 +12,44 @@
 			<copyright>made by MizouziE</copyright>
 		
 		
-			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.mizouzie.dev/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Artificial Intelligence</title>
+				<link>https://www.mizouzie.dev/tags/artificial-intelligence/</link>
+				<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/artificial-intelligence/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Laravel</title>
+				<link>https://www.mizouzie.dev/tags/laravel/</link>
+				<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/laravel/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>PHP</title>
+				<link>https://www.mizouzie.dev/tags/php/</link>
+				<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/php/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Security</title>
+				<link>https://www.mizouzie.dev/tags/security/</link>
+				<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/security/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Web Dev</title>
+				<link>https://www.mizouzie.dev/tags/web-dev/</link>
+				<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/web-dev/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Dnf</title>
 				<link>https://www.mizouzie.dev/tags/dnf/</link>
@@ -41,13 +76,6 @@
 				<link>https://www.mizouzie.dev/tags/work/</link>
 				<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 				<guid>https://www.mizouzie.dev/tags/work/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Artificial Intelligence</title>
-				<link>https://www.mizouzie.dev/tags/artificial-intelligence/</link>
-				<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/artificial-intelligence/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -100,31 +128,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Web Dev</title>
-				<link>https://www.mizouzie.dev/tags/web-dev/</link>
-				<pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/web-dev/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Politics</title>
 				<link>https://www.mizouzie.dev/tags/politics/</link>
 				<pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
 				<guid>https://www.mizouzie.dev/tags/politics/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Laravel</title>
-				<link>https://www.mizouzie.dev/tags/laravel/</link>
-				<pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/laravel/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>PHP</title>
-				<link>https://www.mizouzie.dev/tags/php/</link>
-				<pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/php/</guid>
 				<description></description>
 			</item>
 			<item>

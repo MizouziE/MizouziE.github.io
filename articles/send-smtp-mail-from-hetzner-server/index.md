@@ -5,6 +5,8 @@ date: 2023-06-30
 description: "Laravel Mail Working locally but not on server. Getting stream_socket_client timeout error. We must allow outgoing TCP Connections in Hetzner Firewall."
 tags: ["PHP","web dev","documentation","Dev Ops"]
 related:
+  - title: "Surviving the APHPocalypse"
+    url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Why Do My Pull Requests All Get Rejected?"
     url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
   - title: "Laravel Live London 2026 Takeaways"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/how-to-test-protected-functions-with-phpunit/index.md
   - title: "Undefined type 'Spatie\\Permission\\Models\\' . 'Permission' | 'Role' | 'HasRoles'"
     url: https://www.mizouzie.dev/articles/undefined-type-spatie-permission/index.md
-  - title: "Common Function Comparisons in PHP"
-    url: https://www.mizouzie.dev/articles/common-function-comparisons-in-php/index.md
 ---
 
 # Send SMTP Mail from Hetzner Server with Firewall

@@ -7,14 +7,14 @@ tags: ["web dev","laravel","vue","inertia","formkit"]
 related:
   - title: "How to test protected functions with PHPUnit in your Laravel app"
     url: https://www.mizouzie.dev/articles/how-to-test-protected-functions-with-phpunit/index.md
+  - title: "Surviving the APHPocalypse"
+    url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Why Do My Pull Requests All Get Rejected?"
     url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
   - title: "Laravel Live London 2026 Takeaways"
     url: https://www.mizouzie.dev/articles/laravel-live-london-2026-takeaways/index.md
   - title: "Undefined type 'Spatie\\Permission\\Models\\' . 'Permission' | 'Role' | 'HasRoles'"
     url: https://www.mizouzie.dev/articles/undefined-type-spatie-permission/index.md
-  - title: "Developing a Laravel Application using Tinker"
-    url: https://www.mizouzie.dev/articles/developing-a-laravel-app-using-tinker/index.md
 ---
 
 # How to Unlock Formkit Multistep forms on a Laravel Inertia app with Vue 3

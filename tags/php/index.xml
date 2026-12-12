@@ -12,9 +12,16 @@
 			<copyright>made by MizouziE</copyright>
 		
 		
-			<lastBuildDate>Tue, 11 Aug 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.mizouzie.dev/tags/php/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Surviving the APHPocalypse</title>
+				<link>https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/</link>
+				<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/</guid>
+				<description>How a year of groundwork made PHP2Shell a non-event, and what our security review found after</description>
+			</item>
 			<item>
 				<title>Why Do My Pull Requests All Get Rejected?</title>
 				<link>https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/</link>

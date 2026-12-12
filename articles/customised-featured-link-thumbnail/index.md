@@ -7,14 +7,14 @@ tags: ["web dev","html","meta tag"]
 related:
   - title: "How to make your GitHub project pop on social media"
     url: https://www.mizouzie.dev/articles/make-your-github-project-stand-out/index.md
+  - title: "Surviving the APHPocalypse"
+    url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "What's the Point of All the Static Analysis"
     url: https://www.mizouzie.dev/articles/whats-the-point-of-all-the-static-analysis/index.md
   - title: "Why Do My Pull Requests All Get Rejected?"
     url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
   - title: "Laravel Live London 2026 Takeaways"
     url: https://www.mizouzie.dev/articles/laravel-live-london-2026-takeaways/index.md
-  - title: "Code Block Click Copy"
-    url: https://www.mizouzie.dev/articles/code-block-click-copy/index.md
 ---
 
 # How I just customised my featured link thumbnail

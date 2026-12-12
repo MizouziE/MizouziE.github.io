@@ -7,14 +7,14 @@ tags: ["web dev","laravel","api","learning"]
 related:
   - title: "How to test protected functions with PHPUnit in your Laravel app"
     url: https://www.mizouzie.dev/articles/how-to-test-protected-functions-with-phpunit/index.md
+  - title: "Surviving the APHPocalypse"
+    url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Why Do My Pull Requests All Get Rejected?"
     url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
   - title: "Laravel Live London 2026 Takeaways"
     url: https://www.mizouzie.dev/articles/laravel-live-london-2026-takeaways/index.md
   - title: "Code Block Click Copy"
     url: https://www.mizouzie.dev/articles/code-block-click-copy/index.md
-  - title: "Tum | Modo | Postea"
-    url: https://www.mizouzie.dev/articles/then-now-after/index.md
 ---
 
 # If it doesn't make sense, build a little version

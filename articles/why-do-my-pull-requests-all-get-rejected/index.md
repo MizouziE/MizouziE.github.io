@@ -5,6 +5,8 @@ date: 2026-08-11
 description: "I have made many PRs as open source contributions, and only now realise why so many were closed"
 tags: ["web dev","PHP","laravel","open source"]
 related:
+  - title: "Surviving the APHPocalypse"
+    url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Laravel Live London 2026 Takeaways"
     url: https://www.mizouzie.dev/articles/laravel-live-london-2026-takeaways/index.md
   - title: "How to test protected functions with PHPUnit in your Laravel app"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/undefined-type-spatie-permission/index.md
   - title: "What's the Point of All the Static Analysis"
     url: https://www.mizouzie.dev/articles/whats-the-point-of-all-the-static-analysis/index.md
-  - title: "Code Block Click Copy"
-    url: https://www.mizouzie.dev/articles/code-block-click-copy/index.md
 ---
 
 # Why Do My Pull Requests All Get Rejected?

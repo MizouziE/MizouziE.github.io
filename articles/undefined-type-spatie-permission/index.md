@@ -5,6 +5,8 @@ date: 2023-04-13
 description: "VSCode with intelephense throws a strange and hard to debug error when using the spatie/laravel-permissions package even when you follow the docs to the letter. Here is how to fix it."
 tags: ["web dev","laravel","PHP","VSCode"]
 related:
+  - title: "Surviving the APHPocalypse"
+    url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Why Do My Pull Requests All Get Rejected?"
     url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
   - title: "Laravel Live London 2026 Takeaways"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/how-to-test-protected-functions-with-phpunit/index.md
   - title: "Send SMTP Mail from Hetzner Server with Firewall"
     url: https://www.mizouzie.dev/articles/send-smtp-mail-from-hetzner-server/index.md
-  - title: "How to Unlock Formkit Multistep forms on a Laravel Inertia app with Vue 3"
-    url: https://www.mizouzie.dev/articles/how-to-unlock-formkit-multistep-forms-on-laravel-inertia-app-with-vue-3/index.md
 ---
 
 # Undefined type 'Spatie\Permission\Models\' . 'Permission' | 'Role' | 'HasRoles'

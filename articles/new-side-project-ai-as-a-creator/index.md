@@ -7,14 +7,14 @@ tags: ["web dev","artificial intelligence","OpenAI","midjourney"]
 related:
   - title: "AI as a Creator"
     url: https://www.mizouzie.dev/projects/ai-as-a-creator/index.md
+  - title: "Surviving the APHPocalypse"
+    url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "What's the Point of All the Static Analysis"
     url: https://www.mizouzie.dev/articles/whats-the-point-of-all-the-static-analysis/index.md
   - title: "Why I won't use AI on this blog"
     url: https://www.mizouzie.dev/articles/why-i-wont-use-ai/index.md
   - title: "Optimise Your Hugo Site for AI Agents"
     url: https://www.mizouzie.dev/articles/optimise-your-hugo-site-for-ai-agents/index.md
-  - title: "Why Do My Pull Requests All Get Rejected?"
-    url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
 ---
 
 # New Side Project - AI as a Creator
