@@ -46,36 +46,36 @@
 - [Enkle Word Game](https://www.mizouzie.dev/projects/enkle-word-game/index.md): A game built using JavaScript based on the same concepts as Wordle. Designed to be customisable for my young son to enjoy.
 - [Energy Price News API](https://www.mizouzie.dev/projects/energy-price-news/index.md): A project to create a public API that scrapes news sites for anything concerning the changes in energy prices.
 
-## tl;dr
+## tl;dr (book summaries)
 
-- [The Sun Also Rises](https://www.mizouzie.dev/tldr/the-sun-also-rises/index.md): DNF at chapter 9. Post-war expats drift between Paris cafés, drinking and bickering about nothing in particular
-- [The Death of Ivan Ilyich](https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/index.md): A judge on his deathbed realises the proper, pleasant life he built may have been the wrong one
-- [The Trial](https://www.mizouzie.dev/tldr/the-trial/index.md): A man is arrested and thrust into a pantomime of western legalism, all the while never being told what for
-- [The Prince](https://www.mizouzie.dev/tldr/the-prince/index.md): A user's guide to power, with morality filed under tools
-- [The Checklist Manifesto](https://www.mizouzie.dev/tldr/the-checklist-manifesto/index.md): Why expertise keeps failing at things it already knows, and how a bit of paper fixes it
-- [The Myth of Sisyphus](https://www.mizouzie.dev/tldr/the-myth-of-sisyphus/index.md): The essay The Stranger was the story of, starting from whether life is worth living at all
-- [Designing Data-Intensive Applications](https://www.mizouzie.dev/tldr/designing-data-intensive-applications/index.md): The book that explains what your database is actually doing and why it occasionally lies to you
-- [Emotional Intelligence](https://www.mizouzie.dev/tldr/emotional-intelligence/index.md): A compelling argument that how one manages emotions matters more to life's outcomes than raw intellectual ability
-- [Death's End](https://www.mizouzie.dev/tldr/deaths-end/index.md): The bill for every decision the first two books managed to put off, paid in full
-- [The Dark Forest](https://www.mizouzie.dev/tldr/the-dark-forest/index.md): What you do when the enemy is four hundred years out and you can't keep a single secret
-- [The Three-Body Problem](https://www.mizouzie.dev/tldr/the-three-body-problem/index.md): First contact, except the invitation was sent by someone who'd given up on humanity entirely
-- [Dopamine Nation](https://www.mizouzie.dev/tldr/dopamine-nation/index.md): A psychiatrist explains why more pleasure keeps making us feel worse, and what to do about it
-- [Why I Am So Clever](https://www.mizouzie.dev/tldr/why-i-am-so-clever/index.md): Nietzsche on diet, climate and what to read, which turns out to be the same subject as how to be yourself
-- [Seven Brief Lessons on Physics](https://www.mizouzie.dev/tldr/seven-brief-lessons-on-physics/index.md): Eighty pages that get from Einstein to quantum gravity without a single equation
-- [Atomic Habits](https://www.mizouzie.dev/tldr/atomic-habits/index.md): A systematic breakdown of how small repeated behaviours compound into who you become
-- [REWORK](https://www.mizouzie.dev/tldr/rework/index.md): A business book that mostly argues against doing the things business books tell you to do
-- [Learning Go](https://www.mizouzie.dev/tldr/learning-go/index.md): Idiomatic Go rather than a syntax tour, which is the harder and more useful book to write
-- [Lila](https://www.mizouzie.dev/tldr/lila/index.md): The sequel to the motorcycle one, trying to build an actual working system out of Quality
-- [The Plague](https://www.mizouzie.dev/tldr/the-plague/index.md): A town sealed off and a doctor who keeps working, mostly because the alternative is nothing
-- [The Machine Stops](https://www.mizouzie.dev/tldr/the-machine-stops/index.md): A man in 1909 describing video calls, on demand lectures and a species that has forgotten how to go outside
-- [The Earth Chronicles](https://www.mizouzie.dev/tldr/the-earth-chronicles/index.md): Sumerian tablets read as a literal record of visitors who came here to mine gold
-- [Guns, Germs and Steel](https://www.mizouzie.dev/tldr/guns-germs-and-steel/index.md): Why some continents ended up with all the cargo, answered with crops, livestock and which way the land runs
-- [Sapiens](https://www.mizouzie.dev/tldr/sapiens/index.md): A unique perspective on the evolution of the human species, exploring the most beneficial characteristics
-- [Prisoners of Geography](https://www.mizouzie.dev/tldr/prisoners-of-geography/index.md): Ten maps arguing that leaders matter far less than rivers, mountains and where the ports are
-- [The Stranger](https://www.mizouzie.dev/tldr/the-stranger/index.md): A story of a man faced with absurdity in it's purest form and how he navigates it in simple terms
-- [The Road](https://www.mizouzie.dev/tldr/the-road/index.md): A father, a son, a shopping trolley, and no explanation of what happened
-- [No Country for Old Men](https://www.mizouzie.dev/tldr/no-country-for-old-men/index.md): A man takes a case of money he shouldn't have, and what comes after him doesn't negotiate
+- [The Sun Also Rises by Ernest Hemingway](https://www.mizouzie.dev/tldr/the-sun-also-rises/index.md): DNF at chapter 9. Post-war expats drift between Paris cafés, drinking and bickering about nothing in particular
+- [The Death of Ivan Ilyich by Leo Tolstoy](https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/index.md): A judge on his deathbed realises the proper, pleasant life he built may have been the wrong one
+- [The Trial by Franz Kafka](https://www.mizouzie.dev/tldr/the-trial/index.md): A man is arrested and thrust into a pantomime of western legalism, all the while never being told what for
+- [The Prince by Niccolò Machiavelli](https://www.mizouzie.dev/tldr/the-prince/index.md): A user's guide to power, with morality filed under tools
+- [The Checklist Manifesto by Atul Gawande](https://www.mizouzie.dev/tldr/the-checklist-manifesto/index.md): Why expertise keeps failing at things it already knows, and how a bit of paper fixes it
+- [The Myth of Sisyphus by Albert Camus](https://www.mizouzie.dev/tldr/the-myth-of-sisyphus/index.md): The essay The Stranger was the story of, starting from whether life is worth living at all
+- [Designing Data-Intensive Applications by Martin Kleppmann](https://www.mizouzie.dev/tldr/designing-data-intensive-applications/index.md): The book that explains what your database is actually doing and why it occasionally lies to you
+- [Emotional Intelligence by Daniel Goleman](https://www.mizouzie.dev/tldr/emotional-intelligence/index.md): A compelling argument that how one manages emotions matters more to life's outcomes than raw intellectual ability
+- [Death's End by Cixin Liu](https://www.mizouzie.dev/tldr/deaths-end/index.md): The bill for every decision the first two books managed to put off, paid in full
+- [The Dark Forest by Cixin Liu](https://www.mizouzie.dev/tldr/the-dark-forest/index.md): What you do when the enemy is four hundred years out and you can't keep a single secret
+- [The Three-Body Problem by Cixin Liu](https://www.mizouzie.dev/tldr/the-three-body-problem/index.md): First contact, except the invitation was sent by someone who'd given up on humanity entirely
+- [Dopamine Nation by Anna Lembke](https://www.mizouzie.dev/tldr/dopamine-nation/index.md): A psychiatrist explains why more pleasure keeps making us feel worse, and what to do about it
+- [Why I Am So Clever by Friedrich Nietzsche](https://www.mizouzie.dev/tldr/why-i-am-so-clever/index.md): Nietzsche on diet, climate and what to read, which turns out to be the same subject as how to be yourself
+- [Seven Brief Lessons on Physics by Carlo Rovelli](https://www.mizouzie.dev/tldr/seven-brief-lessons-on-physics/index.md): Eighty pages that get from Einstein to quantum gravity without a single equation
+- [Atomic Habits by James Clear](https://www.mizouzie.dev/tldr/atomic-habits/index.md): A systematic breakdown of how small repeated behaviours compound into who you become
+- [REWORK by Jason Fried and David Heinemeier Hansson](https://www.mizouzie.dev/tldr/rework/index.md): A business book that mostly argues against doing the things business books tell you to do
+- [Learning Go by Jon Bodner](https://www.mizouzie.dev/tldr/learning-go/index.md): Idiomatic Go rather than a syntax tour, which is the harder and more useful book to write
+- [Lila by Robert M. Pirsig](https://www.mizouzie.dev/tldr/lila/index.md): The sequel to the motorcycle one, trying to build an actual working system out of Quality
+- [The Plague by Albert Camus](https://www.mizouzie.dev/tldr/the-plague/index.md): A town sealed off and a doctor who keeps working, mostly because the alternative is nothing
+- [The Machine Stops by E. M. Forster](https://www.mizouzie.dev/tldr/the-machine-stops/index.md): A man in 1909 describing video calls, on demand lectures and a species that has forgotten how to go outside
+- [The Earth Chronicles by Zecharia Sitchin](https://www.mizouzie.dev/tldr/the-earth-chronicles/index.md): Sumerian tablets read as a literal record of visitors who came here to mine gold
+- [Guns, Germs and Steel by Jared Diamond](https://www.mizouzie.dev/tldr/guns-germs-and-steel/index.md): Why some continents ended up with all the cargo, answered with crops, livestock and which way the land runs
+- [Sapiens by Yuval Noah Harari](https://www.mizouzie.dev/tldr/sapiens/index.md): A unique perspective on the evolution of the human species, exploring the most beneficial characteristics
+- [Prisoners of Geography by Tim Marshall](https://www.mizouzie.dev/tldr/prisoners-of-geography/index.md): Ten maps arguing that leaders matter far less than rivers, mountains and where the ports are
+- [The Stranger by Albert Camus](https://www.mizouzie.dev/tldr/the-stranger/index.md): A story of a man faced with absurdity in it's purest form and how he navigates it in simple terms
+- [The Road by Cormac McCarthy](https://www.mizouzie.dev/tldr/the-road/index.md): A father, a son, a shopping trolley, and no explanation of what happened
+- [No Country for Old Men by Cormac McCarthy](https://www.mizouzie.dev/tldr/no-country-for-old-men/index.md): A man takes a case of money he shouldn't have, and what comes after him doesn't negotiate
 
 ## Optional
 
-- [About](https://www.mizouzie.dev/about/): An introduction to who I am and what you can find here
+- [About](https://www.mizouzie.dev/about/index.md): An introduction to who I am and what you can find here
