@@ -1,9 +1,9 @@
 ---
 title: "SEO Keyword Content Analysis"
 url: https://www.mizouzie.dev/projects/seo-keyword-content-analysis/
-date: 2023-02-17
-link: https://mizouzie.github.io/docs-seo-key-content/
-description: "This laravel application analyzes data gathered from your site and your competitor’s sites and gives you a comparative report to highlight where you are missing out on providing content that could help you to rank higher in search engine results. This is an example of the documentation I wrote during the development."
+date: 2022-10-14
+link: https://www.mizouzie.dev/docs-seo-key-content/
+description: "This Laravel application analyses data gathered from your site and your competitors' sites and gives you a comparative report to highlight where you are missing out on providing content that could help you to rank higher in search engine results. This is an example of the documentation I wrote during the development."
 tags: ["documentation","laravel"]
 related:
   - title: "Surviving the APHPocalypse"
@@ -20,4 +20,6 @@ related:
 
 # SEO Keyword Content Analysis
 
-<meta http-equiv="refresh" content="0; url=https://mizouzie.github.io/docs-seo-key-content/"/>
+Read the docs: [SEO Keyword Content Analysis](https://www.mizouzie.dev/docs-seo-key-content/)
+
+Check out the repo: [MizouziE/docs-seo-key-content](https://github.com/MizouziE/docs-seo-key-content)

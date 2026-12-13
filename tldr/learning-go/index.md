@@ -10,14 +10,14 @@ tags: ["Golang","learning"]
 related:
   - title: "3 ways to read input with a Go CLI"
     url: https://www.mizouzie.dev/articles/3-ways-to-read-input-with-go-cli/index.md
-  - title: "Go CLI User Input Experiment"
-    url: https://www.mizouzie.dev/projects/go-input-gist/index.md
   - title: "Blade Trick Randomiser"
     url: https://www.mizouzie.dev/projects/blade-trick-randomiser/index.md
   - title: "Code Block Click Copy"
     url: https://www.mizouzie.dev/articles/code-block-click-copy/index.md
   - title: "Tum | Modo | Postea"
     url: https://www.mizouzie.dev/articles/then-now-after/index.md
+  - title: "MySQL Database Migration to a Remote Server from a .gz mysqldump file"
+    url: https://www.mizouzie.dev/articles/mysql-database-migration-to-remote-server-from-gz-file/index.md
 ---
 
 # Learning Go

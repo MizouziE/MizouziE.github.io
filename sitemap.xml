@@ -314,26 +314,14 @@
     <loc>https://www.mizouzie.dev/tags/golang/</loc>
     <lastmod>2023-02-23T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.mizouzie.dev/projects/ai-as-a-creator/</loc>
-    <lastmod>2023-02-21T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://www.mizouzie.dev/tags/midjourney/</loc>
-    <lastmod>2023-02-21T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.mizouzie.dev/tags/openai/</loc>
-    <lastmod>2023-02-21T00:00:00+00:00</lastmod>
+    <lastmod>2023-02-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/articles/new-side-project-ai-as-a-creator/</loc>
     <lastmod>2023-02-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.mizouzie.dev/projects/go-input-gist/</loc>
-    <lastmod>2023-02-18T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.mizouzie.dev/projects/enkle-word-game/</loc>
-    <lastmod>2023-02-17T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.mizouzie.dev/projects/seo-keyword-content-analysis/</loc>
-    <lastmod>2023-02-17T00:00:00+00:00</lastmod>
+    <loc>https://www.mizouzie.dev/tags/openai/</loc>
+    <lastmod>2023-02-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/articles/make-your-github-project-stand-out/</loc>
     <lastmod>2023-02-16T00:00:00+00:00</lastmod>
@@ -350,16 +338,7 @@
     <loc>https://www.mizouzie.dev/articles/developing-a-laravel-app-using-tinker/</loc>
     <lastmod>2023-02-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.mizouzie.dev/tags/api/</loc>
-    <lastmod>2023-02-05T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://www.mizouzie.dev/tags/docker/</loc>
-    <lastmod>2023-02-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.mizouzie.dev/projects/energy-price-news/</loc>
-    <lastmod>2023-02-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.mizouzie.dev/tags/nodejs/</loc>
     <lastmod>2023-02-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/articles/why-use-docker-for-databases-and-how/</loc>
@@ -367,6 +346,9 @@
   </url><url>
     <loc>https://www.mizouzie.dev/articles/re-reading-old-blogs/</loc>
     <lastmod>2023-02-02T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/projects/seo-keyword-content-analysis/</loc>
+    <lastmod>2022-10-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/tldr/rework/</loc>
     <lastmod>2022-10-08T00:00:00+00:00</lastmod>
@@ -379,6 +361,9 @@
   </url><url>
     <loc>https://www.mizouzie.dev/articles/recognise-struggle/</loc>
     <lastmod>2022-05-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/tags/api/</loc>
+    <lastmod>2022-05-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/articles/build-a-little-version/</loc>
     <lastmod>2022-05-15T00:00:00+00:00</lastmod>
@@ -409,6 +394,15 @@
   </url><url>
     <loc>https://www.mizouzie.dev/tags/html/</loc>
     <lastmod>2022-04-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/projects/enkle-word-game/</loc>
+    <lastmod>2022-04-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/projects/energy-price-news/</loc>
+    <lastmod>2022-04-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/tags/nodejs/</loc>
+    <lastmod>2022-04-08T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/tldr/learning-go/</loc>
     <lastmod>2021-11-03T00:00:00+00:00</lastmod>

@@ -5,8 +5,6 @@ date: 2023-02-20
 description: "Working with AI tools is taking the web development world by storm. This is how I plan to make use of it though."
 tags: ["web dev","artificial intelligence","OpenAI","midjourney"]
 related:
-  - title: "AI as a Creator"
-    url: https://www.mizouzie.dev/projects/ai-as-a-creator/index.md
   - title: "Surviving the APHPocalypse"
     url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "What's the Point of All the Static Analysis"
@@ -15,6 +13,8 @@ related:
     url: https://www.mizouzie.dev/articles/why-i-wont-use-ai/index.md
   - title: "Optimise Your Hugo Site for AI Agents"
     url: https://www.mizouzie.dev/articles/optimise-your-hugo-site-for-ai-agents/index.md
+  - title: "Why Do My Pull Requests All Get Rejected?"
+    url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
 ---
 
 # New Side Project - AI as a Creator

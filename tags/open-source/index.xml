@@ -51,18 +51,18 @@
 				<description>Half the battle of progressing your open source project is getting it noticed and attracting contributors. So make the most of this simple trick.</description>
 			</item>
 			<item>
-				<title>Energy Price News API</title>
-				<link>https://www.mizouzie.dev/projects/energy-price-news/</link>
-				<pubDate>Sun, 05 Feb 2023 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/projects/energy-price-news/</guid>
-				<description>A project to create a public API that scrapes news sites for anything concerning the changes in energy prices.</description>
-			</item>
-			<item>
 				<title>My Top 3 Benefits of Open Source Contribution</title>
 				<link>https://www.mizouzie.dev/articles/benefits-of-os/</link>
 				<pubDate>Fri, 29 Apr 2022 00:00:00 +0000</pubDate>
 				<guid>https://www.mizouzie.dev/articles/benefits-of-os/</guid>
 				<description>There are so many good things about Open Source, but here are my current top 3 from the perspective of an emerging developer</description>
+			</item>
+			<item>
+				<title>Energy Price News API</title>
+				<link>https://www.mizouzie.dev/projects/energy-price-news/</link>
+				<pubDate>Fri, 08 Apr 2022 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/projects/energy-price-news/</guid>
+				<description>A project to create a public API that scrapes news sites for anything concerning the changes in energy prices.</description>
 			</item>
 	</channel>
 </rss>

@@ -42,10 +42,8 @@
 ## Projects
 
 - [Blade Trick Randomiser](https://www.mizouzie.dev/projects/blade-trick-randomiser/index.md): A simple project to create a web app version of the classic roller blading game B.L.A.D.E., which turned into a huge learning opportunity
-- [AI as a Creator](https://www.mizouzie.dev/projects/ai-as-a-creator/index.md): A project using the bi-products of an ongoing AI application development.
-- [Go CLI User Input Experiment](https://www.mizouzie.dev/projects/go-input-gist/index.md): While building a CLI with Go, I ran a few little experiments without business logic to ensure that I was able to read user input exactly as expected.
-- [SEO Keyword Content Analysis](https://www.mizouzie.dev/projects/seo-keyword-content-analysis/index.md): This laravel application analyzes data gathered from your site and your competitor’s sites and gives you a comparative report to highlight where you are missing out on providing content that could help you to rank higher in search engine results. This is an example of the documentation I wrote during the development.
-- [Enkle Word Game](https://www.mizouzie.dev/projects/enkle-word-game/index.md): A game built using JavaScript based on the same concepts as Wordle. Designed to be customizable for my young son to enjoy.
+- [SEO Keyword Content Analysis](https://www.mizouzie.dev/projects/seo-keyword-content-analysis/index.md): This Laravel application analyses data gathered from your site and your competitors' sites and gives you a comparative report to highlight where you are missing out on providing content that could help you to rank higher in search engine results. This is an example of the documentation I wrote during the development.
+- [Enkle Word Game](https://www.mizouzie.dev/projects/enkle-word-game/index.md): A game built using JavaScript based on the same concepts as Wordle. Designed to be customisable for my young son to enjoy.
 - [Energy Price News API](https://www.mizouzie.dev/projects/energy-price-news/index.md): A project to create a public API that scrapes news sites for anything concerning the changes in energy prices.
 
 ## tl;dr

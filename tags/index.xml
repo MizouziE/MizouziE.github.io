@@ -396,14 +396,14 @@
 			<item>
 				<title>Midjourney</title>
 				<link>https://www.mizouzie.dev/tags/midjourney/</link>
-				<pubDate>Tue, 21 Feb 2023 00:00:00 +0000</pubDate>
+				<pubDate>Mon, 20 Feb 2023 00:00:00 +0000</pubDate>
 				<guid>https://www.mizouzie.dev/tags/midjourney/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>OpenAI</title>
 				<link>https://www.mizouzie.dev/tags/openai/</link>
-				<pubDate>Tue, 21 Feb 2023 00:00:00 +0000</pubDate>
+				<pubDate>Mon, 20 Feb 2023 00:00:00 +0000</pubDate>
 				<guid>https://www.mizouzie.dev/tags/openai/</guid>
 				<description></description>
 			</item>
@@ -415,13 +415,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Api</title>
-				<link>https://www.mizouzie.dev/tags/api/</link>
-				<pubDate>Sun, 05 Feb 2023 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/api/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Docker</title>
 				<link>https://www.mizouzie.dev/tags/docker/</link>
 				<pubDate>Sun, 05 Feb 2023 00:00:00 +0000</pubDate>
@@ -429,10 +422,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>NodeJS</title>
-				<link>https://www.mizouzie.dev/tags/nodejs/</link>
-				<pubDate>Sun, 05 Feb 2023 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/nodejs/</guid>
+				<title>Api</title>
+				<link>https://www.mizouzie.dev/tags/api/</link>
+				<pubDate>Sun, 15 May 2022 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/api/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -461,6 +454,13 @@
 				<link>https://www.mizouzie.dev/tags/html/</link>
 				<pubDate>Tue, 19 Apr 2022 00:00:00 +0000</pubDate>
 				<guid>https://www.mizouzie.dev/tags/html/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>NodeJS</title>
+				<link>https://www.mizouzie.dev/tags/nodejs/</link>
+				<pubDate>Fri, 08 Apr 2022 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/nodejs/</guid>
 				<description></description>
 			</item>
 			<item>

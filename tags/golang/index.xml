@@ -23,13 +23,6 @@
 				<description>Tutorial with examples showing 3 different ways to read user input when building a command line interface (CLI) with Go</description>
 			</item>
 			<item>
-				<title>Go CLI User Input Experiment</title>
-				<link>https://www.mizouzie.dev/projects/go-input-gist/</link>
-				<pubDate>Sat, 18 Feb 2023 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/projects/go-input-gist/</guid>
-				<description>While building a CLI with Go, I ran a few little experiments without business logic to ensure that I was able to read user input exactly as expected.</description>
-			</item>
-			<item>
 				<title>Learning Go</title>
 				<link>https://www.mizouzie.dev/tldr/learning-go/</link>
 				<pubDate>Wed, 03 Nov 2021 00:00:00 +0000</pubDate>

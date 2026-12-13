@@ -79,20 +79,6 @@
 				<description>Tutorial with examples showing 3 different ways to read user input when building a command line interface (CLI) with Go</description>
 			</item>
 			<item>
-				<title>Go CLI User Input Experiment</title>
-				<link>https://www.mizouzie.dev/projects/go-input-gist/</link>
-				<pubDate>Sat, 18 Feb 2023 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/projects/go-input-gist/</guid>
-				<description>While building a CLI with Go, I ran a few little experiments without business logic to ensure that I was able to read user input exactly as expected.</description>
-			</item>
-			<item>
-				<title>Enkle Word Game</title>
-				<link>https://www.mizouzie.dev/projects/enkle-word-game/</link>
-				<pubDate>Fri, 17 Feb 2023 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/projects/enkle-word-game/</guid>
-				<description>A game built using JavaScript based on the same concepts as Wordle. Designed to be customizable for my young son to enjoy.</description>
-			</item>
-			<item>
 				<title>Why use Docker for databases and how</title>
 				<link>https://www.mizouzie.dev/articles/why-use-docker-for-databases-and-how/</link>
 				<pubDate>Sun, 05 Feb 2023 00:00:00 +0000</pubDate>
@@ -126,6 +112,13 @@
 				<pubDate>Fri, 29 Apr 2022 00:00:00 +0000</pubDate>
 				<guid>https://www.mizouzie.dev/articles/benefits-of-os/</guid>
 				<description>There are so many good things about Open Source, but here are my current top 3 from the perspective of an emerging developer</description>
+			</item>
+			<item>
+				<title>Enkle Word Game</title>
+				<link>https://www.mizouzie.dev/projects/enkle-word-game/</link>
+				<pubDate>Sun, 17 Apr 2022 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/projects/enkle-word-game/</guid>
+				<description>A game built using JavaScript based on the same concepts as Wordle. Designed to be customisable for my young son to enjoy.</description>
 			</item>
 			<item>
 				<title>Learning Go</title>
