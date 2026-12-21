@@ -5,6 +5,8 @@ date: 2023-02-08
 description: "The Laravel framework has a huge amount of helpful features, let's take a deeper look at one of the most powerful. Tinker."
 tags: ["web dev","laravel","productivity"]
 related:
+  - title: "Notification Fatigue"
+    url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
   - title: "Surviving the APHPocalypse"
     url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Why Do My Pull Requests All Get Rejected?"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/laravel-live-london-2026-takeaways/index.md
   - title: "How to test protected functions with PHPUnit in your Laravel app"
     url: https://www.mizouzie.dev/articles/how-to-test-protected-functions-with-phpunit/index.md
-  - title: "Undefined type 'Spatie\\Permission\\Models\\' . 'Permission' | 'Role' | 'HasRoles'"
-    url: https://www.mizouzie.dev/articles/undefined-type-spatie-permission/index.md
 ---
 
 # Developing a Laravel Application using Tinker

@@ -13,8 +13,8 @@ related:
     url: https://www.mizouzie.dev/articles/recognise-struggle/index.md
   - title: "Starting is one thing, STOPPING is another"
     url: https://www.mizouzie.dev/articles/know-when-to-stop/index.md
-  - title: "I Tried Working at 30,000ft"
-    url: https://www.mizouzie.dev/articles/tried-working-at-30000ft/index.md
+  - title: "Notification Fatigue"
+    url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
 ---
 
 # Re-reading my old blogs

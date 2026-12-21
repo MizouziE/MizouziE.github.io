@@ -16,8 +16,8 @@ related:
     url: https://www.mizouzie.dev/tldr/emotional-intelligence/index.md
   - title: "REWORK"
     url: https://www.mizouzie.dev/tldr/rework/index.md
-  - title: "Why I Am So Clever"
-    url: https://www.mizouzie.dev/tldr/why-i-am-so-clever/index.md
+  - title: "Notification Fatigue"
+    url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
 ---
 
 # Atomic Habits

@@ -13,8 +13,8 @@ related:
     url: https://www.mizouzie.dev/articles/recognise-struggle/index.md
   - title: "Starting is one thing, STOPPING is another"
     url: https://www.mizouzie.dev/articles/know-when-to-stop/index.md
-  - title: "Laravel Live London 2026 Takeaways"
-    url: https://www.mizouzie.dev/articles/laravel-live-london-2026-takeaways/index.md
+  - title: "Notification Fatigue"
+    url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
 ---
 
 # I Tried Working at 30,000ft

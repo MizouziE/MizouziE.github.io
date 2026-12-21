@@ -13,8 +13,8 @@ related:
     url: https://www.mizouzie.dev/articles/how-to-test-protected-functions-with-phpunit/index.md
   - title: "Undefined type 'Spatie\\Permission\\Models\\' . 'Permission' | 'Role' | 'HasRoles'"
     url: https://www.mizouzie.dev/articles/undefined-type-spatie-permission/index.md
-  - title: "What's the Point of All the Static Analysis"
-    url: https://www.mizouzie.dev/articles/whats-the-point-of-all-the-static-analysis/index.md
+  - title: "Notification Fatigue"
+    url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
 ---
 
 # Surviving the APHPocalypse

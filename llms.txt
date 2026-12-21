@@ -4,6 +4,7 @@
 
 ## Posts
 
+- [Notification Fatigue](https://www.mizouzie.dev/articles/notification-fatigue/index.md): I went looking for proof that notification fatigue was their fault, not mine, only to find it isn't really anybody's
 - [Surviving the APHPocalypse](https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md): How a year of groundwork made PHP2Shell a non-event, and what our security review found after
 - [Optimise Your Hugo Site for AI Agents](https://www.mizouzie.dev/articles/optimise-your-hugo-site-for-ai-agents/index.md): If you have used a Hugo generated static site to record your thoughts, it's easy to modernise and make it accessible to LLM agents
 - [What's the Point of All the Static Analysis](https://www.mizouzie.dev/articles/whats-the-point-of-all-the-static-analysis/index.md): Often static analysis tools are lauded for their preventative powers, but they seem to have great value in retrospect too
