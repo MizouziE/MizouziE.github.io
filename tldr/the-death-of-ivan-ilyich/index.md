@@ -8,6 +8,8 @@ influence: "3.96/5"
 description: "A judge on his deathbed realises the proper, pleasant life he built may have been the wrong one"
 tags: ["work","relationships","culture"]
 related:
+  - title: "The Book of Tea"
+    url: https://www.mizouzie.dev/tldr/the-book-of-tea/index.md
   - title: "Lila"
     url: https://www.mizouzie.dev/tldr/lila/index.md
   - title: "Emotional Intelligence"
@@ -16,8 +18,6 @@ related:
     url: https://www.mizouzie.dev/tldr/rework/index.md
   - title: "Guns, Germs and Steel"
     url: https://www.mizouzie.dev/tldr/guns-germs-and-steel/index.md
-  - title: "Sapiens"
-    url: https://www.mizouzie.dev/tldr/sapiens/index.md
 ---
 
 # The Death of Ivan Ilyich

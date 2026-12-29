@@ -2,10 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.mizouzie.dev/articles/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <loc>https://www.mizouzie.dev/tags/aesthetics/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/categories/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/tags/culture/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/categories/philosophy/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/tags/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/tldr/the-book-of-tea/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/tldr/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.mizouzie.dev/articles/</loc>
     <lastmod>2026-12-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/tags/mental-health/</loc>
@@ -23,16 +44,10 @@
     <loc>https://www.mizouzie.dev/categories/self-development/</loc>
     <lastmod>2026-12-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.mizouzie.dev/tags/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://www.mizouzie.dev/tags/web-dev/</loc>
     <lastmod>2026-12-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/categories/web-development/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.mizouzie.dev/</loc>
     <lastmod>2026-12-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/tags/artificial-intelligence/</loc>
@@ -55,15 +70,6 @@
   </url><url>
     <loc>https://www.mizouzie.dev/tldr/the-sun-also-rises/</loc>
     <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.mizouzie.dev/tldr/</loc>
-    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.mizouzie.dev/tags/culture/</loc>
-    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.mizouzie.dev/categories/philosophy/</loc>
-    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.mizouzie.dev/tags/relationships/</loc>
     <lastmod>2026-11-29T00:00:00+00:00</lastmod>

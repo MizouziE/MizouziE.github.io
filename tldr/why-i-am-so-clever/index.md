@@ -16,8 +16,8 @@ related:
     url: https://www.mizouzie.dev/tldr/dopamine-nation/index.md
   - title: "Atomic Habits"
     url: https://www.mizouzie.dev/tldr/atomic-habits/index.md
-  - title: "The Death of Ivan Ilyich"
-    url: https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/index.md
+  - title: "The Book of Tea"
+    url: https://www.mizouzie.dev/tldr/the-book-of-tea/index.md
 ---
 
 # Why I Am So Clever

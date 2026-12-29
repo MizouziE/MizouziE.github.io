@@ -8,6 +8,8 @@ influence: "4.68/5"
 description: "The sequel to the motorcycle one, trying to build an actual working system out of Quality"
 tags: ["morality","culture"]
 related:
+  - title: "The Book of Tea"
+    url: https://www.mizouzie.dev/tldr/the-book-of-tea/index.md
   - title: "The Death of Ivan Ilyich"
     url: https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/index.md
   - title: "Guns, Germs and Steel"
@@ -16,8 +18,6 @@ related:
     url: https://www.mizouzie.dev/tldr/sapiens/index.md
   - title: "The Road"
     url: https://www.mizouzie.dev/tldr/the-road/index.md
-  - title: "No Country for Old Men"
-    url: https://www.mizouzie.dev/tldr/no-country-for-old-men/index.md
 ---
 
 # Lila

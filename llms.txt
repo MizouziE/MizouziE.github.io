@@ -49,6 +49,7 @@
 
 ## tl;dr (book summaries)
 
+- [The Book of Tea by Kakuzō Okakura](https://www.mizouzie.dev/tldr/the-book-of-tea/index.md): A whole Eastern philosophy of imperfection, explained to the West through centuries of ceremonial tea
 - [The Sun Also Rises by Ernest Hemingway](https://www.mizouzie.dev/tldr/the-sun-also-rises/index.md): DNF at chapter 9. Post-war expats drift between Paris cafés, drinking and bickering about nothing in particular
 - [The Death of Ivan Ilyich by Leo Tolstoy](https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/index.md): A judge on his deathbed realises the proper, pleasant life he built may have been the wrong one
 - [The Trial by Franz Kafka](https://www.mizouzie.dev/tldr/the-trial/index.md): A man is arrested and thrust into a pantomime of western legalism, all the while never being told what for
