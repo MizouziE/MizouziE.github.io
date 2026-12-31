@@ -14,10 +14,10 @@ related:
     url: https://www.mizouzie.dev/tldr/emotional-intelligence/index.md
   - title: "Dopamine Nation"
     url: https://www.mizouzie.dev/tldr/dopamine-nation/index.md
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Notification Fatigue"
     url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
-  - title: "Why I Am So Clever"
-    url: https://www.mizouzie.dev/tldr/why-i-am-so-clever/index.md
 ---
 
 # The Checklist Manifesto

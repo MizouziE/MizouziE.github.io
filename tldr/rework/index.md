@@ -10,14 +10,14 @@ tags: ["productivity","work"]
 related:
   - title: "Atomic Habits"
     url: https://www.mizouzie.dev/tldr/atomic-habits/index.md
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Notification Fatigue"
     url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
   - title: "The Death of Ivan Ilyich"
     url: https://www.mizouzie.dev/tldr/the-death-of-ivan-ilyich/index.md
   - title: "The Checklist Manifesto"
     url: https://www.mizouzie.dev/tldr/the-checklist-manifesto/index.md
-  - title: "3 things the best senior developers do"
-    url: https://www.mizouzie.dev/articles/best-senior-developer/index.md
 ---
 
 # REWORK

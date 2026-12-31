@@ -9,12 +9,12 @@ related:
     url: https://www.mizouzie.dev/articles/whats-the-point-of-all-the-static-analysis/index.md
   - title: "Why I won't use AI on this blog"
     url: https://www.mizouzie.dev/articles/why-i-wont-use-ai/index.md
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Surviving the APHPocalypse"
     url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Optimise Your Hugo Site for AI Agents"
     url: https://www.mizouzie.dev/articles/optimise-your-hugo-site-for-ai-agents/index.md
-  - title: "New Side Project - AI as a Creator"
-    url: https://www.mizouzie.dev/articles/new-side-project-ai-as-a-creator/index.md
 ---
 
 # A Reply from the Machine

@@ -13,8 +13,8 @@ related:
     url: https://www.mizouzie.dev/articles/how-to-test-protected-functions-with-phpunit/index.md
   - title: "Undefined type 'Spatie\\Permission\\Models\\' . 'Permission' | 'Role' | 'HasRoles'"
     url: https://www.mizouzie.dev/articles/undefined-type-spatie-permission/index.md
-  - title: "Notification Fatigue"
-    url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
 ---
 
 # Surviving the APHPocalypse

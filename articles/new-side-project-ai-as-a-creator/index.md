@@ -5,6 +5,8 @@ date: 2023-02-20
 description: "Working with AI tools is taking the web development world by storm. This is how I plan to make use of it though."
 tags: ["web dev","artificial intelligence","OpenAI","midjourney"]
 related:
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Surviving the APHPocalypse"
     url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "What's the Point of All the Static Analysis"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/why-i-wont-use-ai/index.md
   - title: "Notification Fatigue"
     url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
-  - title: "Optimise Your Hugo Site for AI Agents"
-    url: https://www.mizouzie.dev/articles/optimise-your-hugo-site-for-ai-agents/index.md
 ---
 
 # New Side Project - AI as a Creator

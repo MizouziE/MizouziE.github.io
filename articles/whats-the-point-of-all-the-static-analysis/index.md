@@ -5,6 +5,8 @@ date: 2026-11-06
 description: "Often static analysis tools are lauded for their preventative powers, but they seem to have great value in retrospect too"
 tags: ["web dev","artificial intelligence","opinion","open source","code quality"]
 related:
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Surviving the APHPocalypse"
     url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Why Do My Pull Requests All Get Rejected?"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/a-reply-from-the-machine/index.md
   - title: "Code Block Click Copy"
     url: https://www.mizouzie.dev/articles/code-block-click-copy/index.md
-  - title: "New Side Project - AI as a Creator"
-    url: https://www.mizouzie.dev/articles/new-side-project-ai-as-a-creator/index.md
 ---
 
 # What's the Point of All the Static Analysis

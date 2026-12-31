@@ -5,6 +5,8 @@ date: 2023-03-24
 description: "Working under the care of a more experienced developer can make or break a junior developer's career. Here are 3 things the best senior developers do."
 tags: ["web dev","career","productivity","learning"]
 related:
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Notification Fatigue"
     url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
   - title: "Laravel Live London 2026 Takeaways"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/code-block-click-copy/index.md
   - title: "Tum | Modo | Postea"
     url: https://www.mizouzie.dev/articles/then-now-after/index.md
-  - title: "How to test protected functions with PHPUnit in your Laravel app"
-    url: https://www.mizouzie.dev/articles/how-to-test-protected-functions-with-phpunit/index.md
 ---
 
 # 3 things the best senior developers do

@@ -4,6 +4,7 @@
 
 ## Posts
 
+- [10x was real, but a few of them x's need to reciprocate](https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md): We now have the tools to work harder than ever before, so some of that work should be inward facing
 - [Notification Fatigue](https://www.mizouzie.dev/articles/notification-fatigue/index.md): I went looking for proof that notification fatigue was their fault, not mine, only to find it isn't really anybody's
 - [Surviving the APHPocalypse](https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md): How a year of groundwork made PHP2Shell a non-event, and what our security review found after
 - [Optimise Your Hugo Site for AI Agents](https://www.mizouzie.dev/articles/optimise-your-hugo-site-for-ai-agents/index.md): If you have used a Hugo generated static site to record your thoughts, it's easy to modernise and make it accessible to LLM agents

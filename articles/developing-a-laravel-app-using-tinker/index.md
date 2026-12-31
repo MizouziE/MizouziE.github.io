@@ -5,6 +5,8 @@ date: 2023-02-08
 description: "The Laravel framework has a huge amount of helpful features, let's take a deeper look at one of the most powerful. Tinker."
 tags: ["web dev","laravel","productivity"]
 related:
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Notification Fatigue"
     url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
   - title: "Surviving the APHPocalypse"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
   - title: "Laravel Live London 2026 Takeaways"
     url: https://www.mizouzie.dev/articles/laravel-live-london-2026-takeaways/index.md
-  - title: "How to test protected functions with PHPUnit in your Laravel app"
-    url: https://www.mizouzie.dev/articles/how-to-test-protected-functions-with-phpunit/index.md
 ---
 
 # Developing a Laravel Application using Tinker

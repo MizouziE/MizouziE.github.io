@@ -5,6 +5,8 @@ date: 2023-07-05
 description: "The rare occasion of me traveling alone came up and I was excited to have a few hours alone with my thoughts and make the most of the opportunity to get loads of work done."
 tags: ["web dev","self-care"]
 related:
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Tum | Modo | Postea"
     url: https://www.mizouzie.dev/articles/then-now-after/index.md
   - title: "L.I.F.T - the anti-advice that could save you"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/recognise-struggle/index.md
   - title: "Starting is one thing, STOPPING is another"
     url: https://www.mizouzie.dev/articles/know-when-to-stop/index.md
-  - title: "Notification Fatigue"
-    url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
 ---
 
 # I Tried Working at 30,000ft

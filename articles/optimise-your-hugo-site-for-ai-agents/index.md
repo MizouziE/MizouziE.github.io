@@ -7,14 +7,14 @@ tags: ["hugo","no build","artificial intelligence"]
 related:
   - title: "Code Block Click Copy"
     url: https://www.mizouzie.dev/articles/code-block-click-copy/index.md
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Surviving the APHPocalypse"
     url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "What's the Point of All the Static Analysis"
     url: https://www.mizouzie.dev/articles/whats-the-point-of-all-the-static-analysis/index.md
   - title: "A Reply from the Machine"
     url: https://www.mizouzie.dev/articles/a-reply-from-the-machine/index.md
-  - title: "Automate Hugo Site Publication to GitHub Pages"
-    url: https://www.mizouzie.dev/articles/automate-hugo-site-publication-to-github-pages/index.md
 ---
 
 # Optimise Your Hugo Site for AI Agents

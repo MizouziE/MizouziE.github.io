@@ -5,6 +5,8 @@ date: 2026-12-20
 description: "I went looking for proof that notification fatigue was their fault, not mine, only to find it isn't really anybody's"
 tags: ["web dev","productivity","mental health","security"]
 related:
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Tum | Modo | Postea"
     url: https://www.mizouzie.dev/articles/then-now-after/index.md
   - title: "L.I.F.T - the anti-advice that could save you"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "3 things the best senior developers do"
     url: https://www.mizouzie.dev/articles/best-senior-developer/index.md
-  - title: "Developing a Laravel Application using Tinker"
-    url: https://www.mizouzie.dev/articles/developing-a-laravel-app-using-tinker/index.md
 ---
 
 # Notification Fatigue

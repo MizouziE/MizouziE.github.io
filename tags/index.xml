@@ -12,9 +12,44 @@
 			<copyright>made by MizouziE</copyright>
 		
 		
-			<lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.mizouzie.dev/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Artificial Intelligence</title>
+				<link>https://www.mizouzie.dev/tags/artificial-intelligence/</link>
+				<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/artificial-intelligence/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mental Health</title>
+				<link>https://www.mizouzie.dev/tags/mental-health/</link>
+				<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/mental-health/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Productivity</title>
+				<link>https://www.mizouzie.dev/tags/productivity/</link>
+				<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/productivity/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Self-Care</title>
+				<link>https://www.mizouzie.dev/tags/self-care/</link>
+				<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/self-care/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Web Dev</title>
+				<link>https://www.mizouzie.dev/tags/web-dev/</link>
+				<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://www.mizouzie.dev/tags/web-dev/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Aesthetics</title>
 				<link>https://www.mizouzie.dev/tags/aesthetics/</link>
@@ -30,38 +65,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Mental Health</title>
-				<link>https://www.mizouzie.dev/tags/mental-health/</link>
-				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/mental-health/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Productivity</title>
-				<link>https://www.mizouzie.dev/tags/productivity/</link>
-				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/productivity/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Security</title>
 				<link>https://www.mizouzie.dev/tags/security/</link>
 				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://www.mizouzie.dev/tags/security/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Web Dev</title>
-				<link>https://www.mizouzie.dev/tags/web-dev/</link>
-				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/web-dev/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Artificial Intelligence</title>
-				<link>https://www.mizouzie.dev/tags/artificial-intelligence/</link>
-				<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/artificial-intelligence/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -265,13 +272,6 @@
 				<link>https://www.mizouzie.dev/tags/javascript/</link>
 				<pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
 				<guid>https://www.mizouzie.dev/tags/javascript/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Self-Care</title>
-				<link>https://www.mizouzie.dev/tags/self-care/</link>
-				<pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate>
-				<guid>https://www.mizouzie.dev/tags/self-care/</guid>
 				<description></description>
 			</item>
 			<item>

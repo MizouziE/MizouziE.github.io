@@ -7,14 +7,14 @@ tags: ["web dev","html","meta tag"]
 related:
   - title: "How to make your GitHub project pop on social media"
     url: https://www.mizouzie.dev/articles/make-your-github-project-stand-out/index.md
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Notification Fatigue"
     url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
   - title: "Surviving the APHPocalypse"
     url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "What's the Point of All the Static Analysis"
     url: https://www.mizouzie.dev/articles/whats-the-point-of-all-the-static-analysis/index.md
-  - title: "Why Do My Pull Requests All Get Rejected?"
-    url: https://www.mizouzie.dev/articles/why-do-my-pull-requests-all-get-rejected/index.md
 ---
 
 # How I just customised my featured link thumbnail

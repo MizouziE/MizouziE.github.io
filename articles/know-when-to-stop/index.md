@@ -5,6 +5,8 @@ date: 2022-04-22
 description: "It is vitally important to keep track of yourself when working. Let's explore a few of the pitfalls."
 tags: ["web dev","self-care","mental health"]
 related:
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Tum | Modo | Postea"
     url: https://www.mizouzie.dev/articles/then-now-after/index.md
   - title: "L.I.F.T - the anti-advice that could save you"
@@ -13,8 +15,6 @@ related:
     url: https://www.mizouzie.dev/articles/recognise-struggle/index.md
   - title: "Notification Fatigue"
     url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
-  - title: "I Tried Working at 30,000ft"
-    url: https://www.mizouzie.dev/articles/tried-working-at-30000ft/index.md
 ---
 
 # Starting is one thing, STOPPING is another

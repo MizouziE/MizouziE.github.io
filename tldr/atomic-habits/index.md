@@ -16,8 +16,8 @@ related:
     url: https://www.mizouzie.dev/tldr/emotional-intelligence/index.md
   - title: "REWORK"
     url: https://www.mizouzie.dev/tldr/rework/index.md
-  - title: "Notification Fatigue"
-    url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
 ---
 
 # Atomic Habits

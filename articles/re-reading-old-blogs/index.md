@@ -7,14 +7,14 @@ tags: ["self-care","mental health","learning"]
 related:
   - title: "Tum | Modo | Postea"
     url: https://www.mizouzie.dev/articles/then-now-after/index.md
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "L.I.F.T - the anti-advice that could save you"
     url: https://www.mizouzie.dev/articles/l-i-f-t/index.md
   - title: "Recognise struggle for what it is"
     url: https://www.mizouzie.dev/articles/recognise-struggle/index.md
   - title: "Starting is one thing, STOPPING is another"
     url: https://www.mizouzie.dev/articles/know-when-to-stop/index.md
-  - title: "Notification Fatigue"
-    url: https://www.mizouzie.dev/articles/notification-fatigue/index.md
 ---
 
 # Re-reading my old blogs

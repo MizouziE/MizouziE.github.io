@@ -12,12 +12,12 @@ related:
     url: https://www.mizouzie.dev/tldr/the-dark-forest/index.md
   - title: "The Three-Body Problem"
     url: https://www.mizouzie.dev/tldr/the-three-body-problem/index.md
+  - title: "10x was real, but a few of them x's need to reciprocate"
+    url: https://www.mizouzie.dev/articles/10x-was-real-but-a-few-of-them-xs-need-to-reciprocate/index.md
   - title: "Surviving the APHPocalypse"
     url: https://www.mizouzie.dev/articles/surviving-the-aphpocalypse/index.md
   - title: "Optimise Your Hugo Site for AI Agents"
     url: https://www.mizouzie.dev/articles/optimise-your-hugo-site-for-ai-agents/index.md
-  - title: "The Trial"
-    url: https://www.mizouzie.dev/tldr/the-trial/index.md
 ---
 
 # The Machine Stops
